@@ -1,0 +1,3661 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Memofile — 統合テキスト作業アプリ</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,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">
+  <style>
+    :root {
+      /* Surfaces & Elevation (Inverted: Crisp White Main Canvas + Cool Gray Sidebar) */
+      --bg-canvas: #FFFFFF;
+      --bg-surface: #FFFFFF;
+      --bg-sidebar: #F5F5F7;
+      --bg-subtle: #F2F3F7;
+      --bg-glass: rgba(245, 245, 247, 0.86);
+      --bg-glass-strong: rgba(255, 255, 255, 0.92);
+      --bg-segmented: rgba(15, 23, 42, 0.06);
+
+      /* Borders & Soft Shadows (Crisp separation for white cards on white canvas) */
+      --border-hairline: rgba(15, 23, 42, 0.09);
+      --border-strong: rgba(15, 23, 42, 0.16);
+      --shadow-card: 0 2px 10px rgba(15, 23, 42, 0.045), 0 1px 2px rgba(15, 23, 42, 0.03);
+      --shadow-nav-active: 0 1px 3px rgba(15, 23, 42, 0.08), 0 0 0 1px rgba(15, 23, 42, 0.05);
+      --shadow-toast: 0 12px 32px rgba(15, 23, 42, 0.12), 0 1px 3px rgba(15, 23, 42, 0.06);
+
+      /* Ink (WCAG AA >= 4.5:1 verified) */
+      --ink-primary: #1D1D1F;
+      --ink-secondary: #515154;
+      --ink-muted: #68686D;
+
+      /* Primary & Semantic Actions */
+      --accent-primary: #0066CC;
+      --accent-primary-hover: #0052A3;
+      --accent-primary-soft: #E8F2FF;
+      --danger-ink: #C5221F;
+      --danger-soft: #FEECEB;
+      --success-accent: #15803D;
+      --focus-ring: 0 0 0 2px #FFFFFF, 0 0 0 4px #0066CC;
+
+      /* Sidebar Navigation Squircle Tints */
+      --nav-memo-bg: #E8F2FF;
+      --nav-memo-ink: #0066CC;
+      --nav-format-bg: #F3ECFF;
+      --nav-format-ink: #6D28D9;
+
+      /* 4 Category System Tints (WCAG AA >= 4.5:1) */
+      --cat-task-bg: #EAF3FF;
+      --cat-task-ink: #0052AD;
+      --cat-task-border: rgba(0, 102, 204, 0.20);
+      --cat-task-accent: #0066CC;
+
+      --cat-idea-bg: #FFF3E0;
+      --cat-idea-ink: #944B00;
+      --cat-idea-border: rgba(217, 119, 6, 0.24);
+      --cat-idea-accent: #D97706;
+
+      --cat-question-bg: #F4EBFF;
+      --cat-question-ink: #6B21A8;
+      --cat-question-border: rgba(124, 58, 237, 0.22);
+      --cat-question-accent: #7C3AED;
+
+      --cat-note-bg: #E6F7F4;
+      --cat-note-ink: #0F5E59;
+      --cat-note-border: rgba(13, 148, 136, 0.22);
+      --cat-note-accent: #0D9488;
+
+      /* Formatter Tool Groups */
+      --group-clean-bg: #EFF6FF;
+      --group-clean-ink: #0052AD;
+      --group-clean-border: rgba(0, 102, 204, 0.24);
+
+      --group-convert-bg: #F4EBFF;
+      --group-convert-ink: #5B21B6;
+      --group-convert-border: rgba(109, 40, 217, 0.24);
+
+      /* Geometry, Spacing & Motion */
+      --radius-card: 16px;
+      --radius-memo-card: 18px;
+      --radius-inner: 12px;
+      --radius-btn: 10px;
+      --radius-squircle: 8px;
+      --radius-pill: 9999px;
+      --sidebar-width: 240px;
+      --sidebar-collapsed: 68px;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+      /* Clean Typography (Matched to Version 1) */
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+      --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-padding-top: 72px;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+
+    button,
+    input,
+    textarea {
+      font: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    button:disabled {
+      cursor: not-allowed;
+      opacity: 0.45;
+    }
+
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible {
+      outline: none;
+      box-shadow: var(--focus-ring);
+    }
+
+    svg.icon {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+      stroke-width: 1.65;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      flex-shrink: 0;
+    }
+
+    svg.icon-sm {
+      width: 15px;
+      height: 15px;
+    }
+
+    svg.icon-xs {
+      width: 13px;
+      height: 13px;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* =========================================================================
+       App Shell & Colorful Liquid Glass Sidebar (Version 2)
+       ========================================================================= */
+    .app-shell {
+      display: flex;
+      min-height: 100dvh;
+      width: 100%;
+      background-color: var(--bg-canvas);
+    }
+
+    .mobile-header {
+      display: none;
+    }
+
+    .sidebar-backdrop {
+      display: none;
+    }
+
+    .sidebar {
+      position: sticky;
+      top: 0;
+      height: 100dvh;
+      width: var(--sidebar-width);
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 16px 12px;
+      background-color: var(--bg-glass);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      backdrop-filter: blur(20px) saturate(180%);
+      border-right: 1px solid var(--border-hairline);
+      transition: width 260ms var(--ease-out), padding 260ms var(--ease-out);
+      z-index: 25;
+      overflow: hidden;
+    }
+
+    .sidebar[data-collapsed="true"] {
+      width: var(--sidebar-collapsed);
+      padding: 16px 10px;
+    }
+
+    .sidebar-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      min-height: 46px;
+    }
+
+    .sidebar[data-collapsed="true"] .sidebar-top {
+      justify-content: center;
+    }
+
+    .sidebar-brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding-left: 4px;
+      min-width: 0;
+      overflow: hidden;
+      transition: opacity 180ms var(--ease-out), width 220ms var(--ease-out), padding 220ms var(--ease-out);
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      overflow: hidden;
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.08);
+    }
+
+    .brand-icon-img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .sidebar-brand-name {
+      font-size: 19px;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      color: var(--ink-primary);
+      white-space: nowrap;
+    }
+
+    .sidebar[data-collapsed="true"] .sidebar-brand {
+      opacity: 0;
+      width: 0;
+      padding-left: 0;
+      pointer-events: none;
+    }
+
+    .sidebar-toggle {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--radius-btn);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink-secondary);
+      flex-shrink: 0;
+      transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out);
+    }
+
+    .sidebar-toggle:hover {
+      background-color: rgba(15, 23, 42, 0.06);
+      color: var(--ink-primary);
+    }
+
+    .sidebar-section-label {
+      padding: 0 10px;
+      margin: 0 0 6px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      transition: opacity 160ms var(--ease-out), height 200ms var(--ease-out), margin 200ms var(--ease-out);
+    }
+
+    .sidebar[data-collapsed="true"] .sidebar-section-label {
+      opacity: 0;
+      height: 0;
+      margin-bottom: 0;
+    }
+
+    .sidebar-nav {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .nav-thumb {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 0;
+      border-radius: var(--radius-inner);
+      background-color: var(--bg-surface);
+      box-shadow: var(--shadow-nav-active);
+      pointer-events: none;
+      opacity: 0;
+      z-index: 0;
+      transition: transform 280ms var(--ease-out), height 280ms var(--ease-out), opacity 160ms var(--ease-out);
+    }
+
+    .nav-thumb.is-ready {
+      opacity: 1;
+    }
+
+    .nav-item {
+      position: relative;
+      z-index: 1;
+      height: 44px;
+      width: 100%;
+      padding: 0 10px 0 8px;
+      border-radius: var(--radius-inner);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background-color: transparent;
+      color: var(--ink-secondary);
+      font-size: 14px;
+      font-weight: 500;
+      text-align: left;
+      white-space: nowrap;
+      overflow: hidden;
+      transition: background-color 180ms var(--ease-out), color 200ms var(--ease-out), padding 220ms var(--ease-out);
+    }
+
+    .nav-item:not(.is-active):hover {
+      background-color: rgba(15, 23, 42, 0.045);
+      color: var(--ink-primary);
+    }
+
+    .nav-item.is-active {
+      color: var(--ink-primary);
+      font-weight: 600;
+    }
+
+    .nav-icon-squircle {
+      width: 28px;
+      height: 28px;
+      border-radius: var(--radius-squircle);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background-color 200ms var(--ease-out), color 200ms var(--ease-out), box-shadow 200ms var(--ease-out);
+    }
+
+    .nav-item[data-tab="memo"] .nav-icon-squircle {
+      background-color: var(--nav-memo-bg);
+      color: var(--nav-memo-ink);
+    }
+
+    .nav-item[data-tab="memo"].is-active .nav-icon-squircle {
+      background-color: var(--nav-memo-ink);
+      color: #FFFFFF;
+      box-shadow: 0 2px 6px rgba(0, 102, 204, 0.28);
+    }
+
+    .nav-item[data-tab="formatter"] .nav-icon-squircle {
+      background-color: var(--nav-format-bg);
+      color: var(--nav-format-ink);
+    }
+
+    .nav-item[data-tab="formatter"].is-active .nav-icon-squircle {
+      background-color: var(--nav-format-ink);
+      color: #FFFFFF;
+      box-shadow: 0 2px 6px rgba(109, 40, 217, 0.28);
+    }
+
+    .nav-label {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      transition: opacity 160ms var(--ease-out);
+    }
+
+    .nav-kbd {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      background-color: var(--bg-subtle);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-variant-numeric: tabular-nums;
+      transition: opacity 160ms var(--ease-out);
+    }
+
+    .sidebar[data-collapsed="true"] .nav-item {
+      padding: 0;
+      justify-content: center;
+      gap: 0;
+    }
+
+    .sidebar[data-collapsed="true"] .nav-label,
+    .sidebar[data-collapsed="true"] .nav-kbd {
+      opacity: 0;
+      width: 0;
+      padding: 0;
+      flex: 0 0 0;
+      pointer-events: none;
+    }
+
+    .sidebar-footer {
+      margin-top: auto;
+      padding: 12px 8px 4px;
+      border-top: 1px solid var(--border-hairline);
+      font-size: 12px;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      transition: opacity 180ms var(--ease-out);
+    }
+
+    .sidebar[data-collapsed="true"] .sidebar-footer {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .shortcut-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .shortcut-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .kbd-chip {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      background-color: rgba(15, 23, 42, 0.06);
+      border-radius: 6px;
+      padding: 2px 7px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* =========================================================================
+       Main Content Stage & Clean View Header (Version 1 Typography)
+       ========================================================================= */
+    .main-area {
+      flex: 1;
+      min-width: 0;
+      padding: 32px 44px calc(72px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .tab-panel {
+      display: none;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .tab-panel.is-active {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .tab-panel-memo,
+    .tab-panel-formatter {
+      max-width: 1000px;
+    }
+
+    .view-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .view-title-group {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .view-title {
+      margin: 0;
+      font-size: 24px;
+      line-height: 1.25;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+    }
+
+    .view-count {
+      font-size: 13px;
+      color: var(--ink-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .view-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* =========================================================================
+       Buttons (Version 1 Refined Weight + WCAG AA Contrast)
+       ========================================================================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      height: 36px;
+      padding: 0 14px;
+      border-radius: var(--radius-btn);
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1;
+      white-space: nowrap;
+      transition: background-color 180ms var(--ease-out), border-color 180ms var(--ease-out), color 180ms var(--ease-out), box-shadow 180ms var(--ease-out), transform 140ms var(--ease-out), opacity 180ms var(--ease-out);
+    }
+
+    .btn:active:not(:disabled) {
+      transform: scale(0.985);
+    }
+
+    .btn-primary {
+      background-color: var(--accent-primary);
+      color: #FFFFFF;
+      box-shadow: 0 1px 2px rgba(0, 102, 204, 0.22);
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background-color: var(--accent-primary-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-surface);
+      color: var(--ink-primary);
+      border: 1px solid var(--border-hairline);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+    }
+
+    .btn-secondary:hover:not(:disabled) {
+      background-color: var(--bg-subtle);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary.is-active {
+      background-color: var(--nav-format-bg);
+      border-color: var(--group-convert-border);
+      color: var(--group-convert-ink);
+      font-weight: 600;
+    }
+
+    .btn-ghost {
+      background-color: transparent;
+      color: var(--ink-secondary);
+    }
+
+    .btn-ghost:hover:not(:disabled) {
+      background-color: rgba(15, 23, 42, 0.06);
+      color: var(--ink-primary);
+    }
+
+    .btn-danger-ghost {
+      background-color: var(--bg-surface);
+      color: var(--danger-ink);
+      border: 1px solid var(--border-hairline);
+    }
+
+    .btn-danger-ghost:hover:not(:disabled) {
+      background-color: var(--danger-soft);
+      border-color: rgba(197, 34, 31, 0.25);
+    }
+
+    .btn-sm {
+      height: 30px;
+      padding: 0 11px;
+      font-size: 12px;
+      border-radius: 8px;
+    }
+
+    .btn-save-lg {
+      height: 38px;
+      padding: 0 18px;
+      font-size: 14px;
+    }
+
+    .btn-kbd-hint {
+      font-size: 11px;
+      opacity: 0.85;
+      font-variant-numeric: tabular-nums;
+      font-weight: 400;
+    }
+
+    /* =========================================================================
+       Category Badges (Clean Dot Pill Style)
+       ========================================================================= */
+    .category-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 26px;
+      padding: 0 12px;
+      border-radius: var(--radius-pill);
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1;
+      border: 1px solid transparent;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background-color 200ms var(--ease-out), color 200ms var(--ease-out), border-color 200ms var(--ease-out);
+    }
+
+    .category-badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: currentColor;
+      opacity: 0.85;
+      flex-shrink: 0;
+    }
+
+    .badge-task {
+      background-color: var(--cat-task-bg);
+      color: var(--cat-task-ink);
+      border-color: var(--cat-task-border);
+    }
+
+    .badge-idea {
+      background-color: var(--cat-idea-bg);
+      color: var(--cat-idea-ink);
+      border-color: var(--cat-idea-border);
+    }
+
+    .badge-question {
+      background-color: var(--cat-question-bg);
+      color: var(--cat-question-ink);
+      border-color: var(--cat-question-border);
+    }
+
+    .badge-note {
+      background-color: var(--cat-note-bg);
+      color: var(--cat-note-ink);
+      border-color: var(--cat-note-border);
+    }
+
+    /* =========================================================================
+       Tab 1: Spacious Quick-Capture Composer (Version 1 Clean Structure, Larger)
+       ========================================================================= */
+    .composer-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-memo-card);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      transition: border-color 200ms var(--ease-out), box-shadow 200ms var(--ease-out);
+    }
+
+    .composer-card:focus-within {
+      border-color: rgba(0, 102, 204, 0.40);
+      box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.14), var(--shadow-card);
+    }
+
+    .composer-textarea {
+      display: block;
+      width: 100%;
+      min-height: 136px;
+      max-height: 360px;
+      padding: 22px 26px 16px;
+      border: none;
+      resize: none;
+      background-color: transparent;
+      color: var(--ink-primary);
+      font-size: 16.5px;
+      line-height: 1.7;
+    }
+
+    .composer-textarea::placeholder {
+      color: var(--ink-muted);
+    }
+
+    .composer-textarea:focus-visible {
+      box-shadow: none;
+    }
+
+    .composer-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 13px 20px 14px 24px;
+      border-top: 1px solid rgba(15, 23, 42, 0.06);
+      background-color: rgba(245, 245, 247, 0.45);
+    }
+
+    .composer-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .prefix-divider {
+      width: 1px;
+      height: 16px;
+      background-color: var(--border-hairline);
+    }
+
+    .prefix-chips {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .prefix-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      height: 28px;
+      padding: 0 11px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-hairline);
+      background-color: var(--bg-surface);
+      color: var(--ink-secondary);
+      font-size: 12.5px;
+      font-weight: 500;
+      white-space: nowrap;
+      transition: background-color 180ms var(--ease-out), border-color 180ms var(--ease-out), color 180ms var(--ease-out);
+    }
+
+    .prefix-chip:hover {
+      background-color: var(--bg-subtle);
+      border-color: var(--border-strong);
+      color: var(--ink-primary);
+    }
+
+    .prefix-chip-key {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      opacity: 0.85;
+    }
+
+    .prefix-chip[data-category="task"][aria-pressed="true"] {
+      background-color: var(--cat-task-bg);
+      border-color: var(--cat-task-border);
+      color: var(--cat-task-ink);
+      font-weight: 600;
+    }
+
+    .prefix-chip[data-category="idea"][aria-pressed="true"] {
+      background-color: var(--cat-idea-bg);
+      border-color: var(--cat-idea-border);
+      color: var(--cat-idea-ink);
+      font-weight: 600;
+    }
+
+    .prefix-chip[data-category="question"][aria-pressed="true"] {
+      background-color: var(--cat-question-bg);
+      border-color: var(--cat-question-border);
+      color: var(--cat-question-ink);
+      font-weight: 600;
+    }
+
+    /* =========================================================================
+       Tab 1: Clean Controls Row with Colored Category Filter Tabs
+       ========================================================================= */
+    .memo-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .filter-scroll {
+      max-width: 100%;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      border-radius: var(--radius-pill);
+    }
+
+    .filter-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-tabs {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px;
+      border-radius: var(--radius-pill);
+      background-color: var(--bg-segmented);
+    }
+
+    .filter-thumb {
+      position: absolute;
+      top: 4px;
+      bottom: 4px;
+      left: 0;
+      width: 0;
+      border-radius: var(--radius-pill);
+      border: 1px solid transparent;
+      background-color: var(--bg-surface);
+      box-shadow: var(--shadow-nav-active);
+      pointer-events: none;
+      opacity: 0;
+      transition: transform 280ms var(--ease-out), width 280ms var(--ease-out), background-color 220ms var(--ease-out), border-color 220ms var(--ease-out), opacity 160ms var(--ease-out);
+      z-index: 0;
+    }
+
+    .filter-thumb.is-ready {
+      opacity: 1;
+    }
+
+    .filter-thumb[data-filter="all"] {
+      background-color: var(--bg-surface);
+      border-color: rgba(15, 23, 42, 0.05);
+    }
+
+    .filter-thumb[data-filter="task"] {
+      background-color: var(--cat-task-bg);
+      border-color: var(--cat-task-border);
+    }
+
+    .filter-thumb[data-filter="idea"] {
+      background-color: var(--cat-idea-bg);
+      border-color: var(--cat-idea-border);
+    }
+
+    .filter-thumb[data-filter="question"] {
+      background-color: var(--cat-question-bg);
+      border-color: var(--cat-question-border);
+    }
+
+    .filter-thumb[data-filter="note"] {
+      background-color: var(--cat-note-bg);
+      border-color: var(--cat-note-border);
+    }
+
+    .filter-tab-btn {
+      position: relative;
+      z-index: 1;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 32px;
+      padding: 0 13px;
+      border-radius: var(--radius-pill);
+      border: 1px solid transparent;
+      background-color: transparent;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      transition: color 200ms var(--ease-out);
+    }
+
+    .filter-tab-btn:hover {
+      color: var(--ink-primary);
+    }
+
+    .filter-tab-btn.is-active {
+      font-weight: 600;
+    }
+
+    .filter-tab-btn[data-filter="all"].is-active {
+      color: var(--ink-primary);
+    }
+
+    .filter-tab-btn[data-filter="task"].is-active {
+      color: var(--cat-task-ink);
+    }
+
+    .filter-tab-btn[data-filter="idea"].is-active {
+      color: var(--cat-idea-ink);
+    }
+
+    .filter-tab-btn[data-filter="question"].is-active {
+      color: var(--cat-question-ink);
+    }
+
+    .filter-tab-btn[data-filter="note"].is-active {
+      color: var(--cat-note-ink);
+    }
+
+    .filter-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .filter-dot-all { background: linear-gradient(135deg, #0066CC, #7C3AED); }
+    .filter-dot-task { background-color: var(--cat-task-accent); }
+    .filter-dot-idea { background-color: var(--cat-idea-accent); }
+    .filter-dot-question { background-color: var(--cat-question-accent); }
+    .filter-dot-note { background-color: var(--cat-note-accent); }
+
+    .filter-count {
+      font-size: 11.5px;
+      font-weight: 600;
+      opacity: 0.78;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .search-field {
+      position: relative;
+      display: flex;
+      align-items: center;
+      flex: 1 1 200px;
+      max-width: 280px;
+      min-width: 170px;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      color: var(--ink-muted);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 38px;
+      padding: 0 34px 0 36px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-hairline);
+      background-color: var(--bg-surface);
+      color: var(--ink-primary);
+      font-size: 13.5px;
+      transition: border-color 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+    }
+
+    .search-input::placeholder {
+      color: var(--ink-muted);
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: rgba(0, 102, 204, 0.45);
+      box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.14);
+    }
+
+    .search-input::-webkit-search-cancel-button {
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 7px;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink-muted);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 150ms var(--ease-out), background-color 150ms var(--ease-out), color 150ms var(--ease-out);
+    }
+
+    .search-clear.is-visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .search-clear:hover {
+      background-color: rgba(15, 23, 42, 0.08);
+      color: var(--ink-primary);
+    }
+
+    /* =========================================================================
+       Tab 1: Enlarged Clean White Memo Cards (No Edge Color Strips)
+       ========================================================================= */
+    .memo-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .memo-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-memo-card);
+      box-shadow: var(--shadow-card);
+      padding: 24px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: border-color 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+    }
+
+    .memo-card:hover {
+      border-color: var(--border-strong);
+    }
+
+    .memo-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      min-height: 30px;
+    }
+
+    .memo-card-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .memo-time {
+      font-size: 13px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .memo-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 4px;
+      opacity: 0.45;
+      transition: opacity 180ms var(--ease-out);
+    }
+
+    .memo-card:hover .memo-actions,
+    .memo-card:focus-within .memo-actions {
+      opacity: 1;
+    }
+
+    .memo-action-btn {
+      height: 32px;
+      padding: 0 10px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      transition: background-color 160ms var(--ease-out), color 160ms var(--ease-out), transform 140ms var(--ease-out);
+    }
+
+    .memo-action-btn:hover {
+      background-color: var(--bg-subtle);
+      color: var(--ink-primary);
+    }
+
+    .memo-action-btn:active {
+      transform: scale(0.98);
+    }
+
+    .memo-action-send:hover {
+      background-color: var(--nav-format-bg);
+      color: var(--group-convert-ink);
+    }
+
+    .memo-action-delete:hover {
+      background-color: var(--danger-soft);
+      color: var(--danger-ink);
+    }
+
+    .memo-body-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .task-checkbox {
+      width: 24px;
+      height: 24px;
+      margin-top: 3px;
+      border-radius: 50%;
+      border: 1.8px solid rgba(15, 23, 42, 0.24);
+      background-color: var(--bg-surface);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: #FFFFFF;
+      transition: background-color 200ms var(--ease-out), border-color 200ms var(--ease-out), transform 140ms var(--ease-out);
+    }
+
+    .task-checkbox:hover {
+      border-color: var(--accent-primary);
+    }
+
+    .task-checkbox:active {
+      transform: scale(0.94);
+    }
+
+    .task-checkbox.is-checked {
+      background-color: var(--accent-primary);
+      border-color: var(--accent-primary);
+    }
+
+    .task-checkbox svg {
+      width: 13px;
+      height: 13px;
+      stroke: currentColor;
+      stroke-width: 2.3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      opacity: 0;
+      transform: scale(0.65);
+      transition: opacity 160ms var(--ease-out), transform 200ms var(--ease-out);
+    }
+
+    .task-checkbox.is-checked svg {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .memo-text {
+      margin: 0;
+      flex: 1;
+      min-width: 0;
+      font-size: 16.5px;
+      line-height: 1.72;
+      color: var(--ink-primary);
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      transition: color 200ms var(--ease-out);
+    }
+
+    .memo-card.is-completed .memo-text {
+      color: var(--ink-muted);
+      text-decoration: line-through;
+    }
+
+    /* Inline Memo Editor */
+    .memo-edit-box {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .memo-edit-textarea {
+      width: 100%;
+      min-height: 110px;
+      padding: 14px 16px;
+      border-radius: var(--radius-btn);
+      border: 1px solid var(--accent-primary);
+      box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.14);
+      background-color: var(--bg-surface);
+      color: var(--ink-primary);
+      font-size: 16px;
+      line-height: 1.65;
+      resize: vertical;
+    }
+
+    .memo-edit-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .memo-edit-cats {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .memo-edit-cat-btn {
+      height: 28px;
+      padding: 0 11px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-hairline);
+      background-color: var(--bg-subtle);
+      color: var(--ink-secondary);
+      font-size: 12.5px;
+      font-weight: 500;
+      transition: background-color 160ms var(--ease-out), border-color 160ms var(--ease-out), color 160ms var(--ease-out);
+    }
+
+    .memo-edit-cat-btn.is-selected {
+      background-color: var(--accent-primary-soft);
+      border-color: rgba(0, 102, 204, 0.35);
+      color: var(--cat-task-ink);
+      font-weight: 600;
+    }
+
+    .memo-edit-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Spacious Empty State */
+    .empty-state {
+      background-color: var(--bg-surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-memo-card);
+      padding: 44px 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .empty-state-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ink-primary);
+      letter-spacing: -0.01em;
+    }
+
+    .empty-state-desc {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-secondary);
+      line-height: 1.65;
+    }
+
+    .empty-state-rules {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* =========================================================================
+       Tab 2: Batch Text Formatter (Version 2 Color Tool Shelf & Bento Stats)
+       ========================================================================= */
+    .tool-shelf {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .tool-group {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .tool-group + .tool-group {
+      padding-top: 14px;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .tool-group-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      min-width: 68px;
+      height: 30px;
+      padding: 0 10px;
+      border-radius: var(--radius-pill);
+      font-size: 12px;
+      font-weight: 600;
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    .tool-group-clean .tool-group-badge {
+      background-color: var(--group-clean-bg);
+      color: var(--group-clean-ink);
+    }
+
+    .tool-group-convert .tool-group-badge {
+      background-color: var(--group-convert-bg);
+      color: var(--group-convert-ink);
+    }
+
+    .tool-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .tool-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 34px;
+      padding: 0 13px;
+      border-radius: var(--radius-btn);
+      border: 1px solid var(--border-hairline);
+      background-color: var(--bg-subtle);
+      color: var(--ink-primary);
+      font-size: 13px;
+      font-weight: 500;
+      white-space: nowrap;
+      transition: background-color 180ms var(--ease-out), border-color 180ms var(--ease-out), color 180ms var(--ease-out);
+    }
+
+    .tool-group-clean .tool-btn:hover {
+      background-color: var(--group-clean-bg);
+      border-color: var(--group-clean-border);
+      color: var(--group-clean-ink);
+    }
+
+    .tool-group-convert .tool-btn:hover {
+      background-color: var(--group-convert-bg);
+      border-color: var(--group-convert-border);
+      color: var(--group-convert-ink);
+    }
+
+    /* 4-Tile Bento Real-Time Stats */
+    .stats-bento-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .stat-tile {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-inner);
+      box-shadow: var(--shadow-card);
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .stat-tile-head {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+    }
+
+    .stat-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .stat-dot-blue { background-color: var(--cat-task-accent); }
+    .stat-dot-teal { background-color: var(--cat-note-accent); }
+    .stat-dot-amber { background-color: var(--cat-idea-accent); }
+    .stat-dot-violet { background-color: var(--cat-question-accent); }
+
+    .stat-tile-value {
+      font-size: 22px;
+      line-height: 1.2;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Formatter Editor Card (1-Pane / 2-Pane Split) */
+    .formatter-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: border-color 200ms var(--ease-out), box-shadow 200ms var(--ease-out);
+    }
+
+    .formatter-card:focus-within {
+      border-color: rgba(0, 102, 204, 0.36);
+      box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.12), var(--shadow-card);
+    }
+
+    .formatter-panes {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .formatter-panes.is-split {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .formatter-pane {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .formatter-pane-before {
+      display: none;
+      background-color: #FAFBFD;
+      border-right: 1px solid var(--border-hairline);
+    }
+
+    .formatter-panes.is-split .formatter-pane-before {
+      display: flex;
+    }
+
+    .pane-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 18px;
+      border-bottom: 1px solid var(--border-hairline);
+      background-color: #FAFBFD;
+    }
+
+    .pane-label {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+    }
+
+    .pane-badge {
+      font-size: 12px;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .formatter-textarea {
+      width: 100%;
+      min-height: 360px;
+      padding: 18px 20px;
+      border: none;
+      resize: vertical;
+      background-color: transparent;
+      color: var(--ink-primary);
+      font-size: 15.5px;
+      line-height: 1.68;
+    }
+
+    .formatter-textarea-readonly {
+      color: var(--ink-secondary);
+      background-color: transparent;
+    }
+
+    .formatter-textarea::placeholder {
+      color: var(--ink-muted);
+    }
+
+    .formatter-textarea:focus-visible {
+      box-shadow: none;
+    }
+
+    .formatter-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 12px 18px;
+      border-top: 1px solid var(--border-hairline);
+      background-color: #FAFBFD;
+    }
+
+    .formatter-hint {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .formatter-footer-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* =========================================================================
+       Liquid Glass Toast Notification (Single Live Region)
+       ========================================================================= */
+    .toast-region {
+      position: fixed;
+      left: 50%;
+      bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+      transform: translateX(-50%);
+      z-index: 60;
+      pointer-events: none;
+      width: max-content;
+      max-width: calc(100vw - 32px);
+    }
+
+    .toast-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 10px 16px;
+      border-radius: var(--radius-pill);
+      background-color: var(--bg-glass-strong);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      backdrop-filter: blur(20px) saturate(180%);
+      border: 1px solid var(--border-hairline);
+      box-shadow: var(--shadow-toast);
+      color: var(--ink-primary);
+      font-size: 13px;
+      font-weight: 500;
+      opacity: 0;
+      transform: translateY(10px) scale(0.98);
+      transition: opacity 220ms var(--ease-out), transform 240ms var(--ease-out);
+    }
+
+    .toast-pill.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .toast-dot {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background-color: var(--accent-primary-soft);
+      color: var(--accent-primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* =========================================================================
+       Touch & Responsive Design (Mobile <= 767px)
+       ========================================================================= */
+    @media (hover: none) {
+      .memo-actions {
+        opacity: 1;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .app-shell {
+        flex-direction: column;
+      }
+
+      .mobile-header {
+        position: sticky;
+        top: 0;
+        z-index: 30;
+        min-height: 56px;
+        padding: 6px 12px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        background-color: var(--bg-glass);
+        -webkit-backdrop-filter: blur(20px) saturate(180%);
+        backdrop-filter: blur(20px) saturate(180%);
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .mobile-header-left {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        min-width: 0;
+      }
+
+      .mobile-header-title {
+        font-size: 16px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        color: var(--ink-primary);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .mobile-quick-switch {
+        display: inline-flex;
+        align-items: center;
+        padding: 3px;
+        border-radius: var(--radius-pill);
+        background-color: var(--bg-subtle);
+      }
+
+      .mobile-switch-btn {
+        min-height: 36px;
+        padding: 0 11px;
+        border-radius: var(--radius-pill);
+        font-size: 12px;
+        font-weight: 500;
+        color: var(--ink-secondary);
+        white-space: nowrap;
+      }
+
+      .mobile-switch-btn.is-active {
+        background-color: var(--bg-surface);
+        color: var(--ink-primary);
+        font-weight: 600;
+        box-shadow: var(--shadow-nav-active);
+      }
+
+      .sidebar-toggle {
+        width: 44px;
+        height: 44px;
+      }
+
+      .sidebar-backdrop {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background-color: rgba(15, 23, 42, 0.28);
+        -webkit-backdrop-filter: blur(4px);
+        backdrop-filter: blur(4px);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 220ms var(--ease-out);
+        z-index: 35;
+      }
+
+      .sidebar-backdrop.is-visible {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: 268px;
+        transform: translateX(-100%);
+        transition: transform 280ms var(--ease-out);
+        z-index: 40;
+        background-color: var(--bg-sidebar);
+        box-shadow: 0 16px 40px rgba(15, 23, 42, 0.16);
+      }
+
+      .sidebar[data-collapsed="true"] {
+        width: 268px;
+        padding: 16px 12px;
+      }
+
+      .sidebar[data-collapsed="true"] .sidebar-brand,
+      .sidebar[data-collapsed="true"] .sidebar-section-label,
+      .sidebar[data-collapsed="true"] .sidebar-footer {
+        opacity: 1;
+        width: auto;
+        height: auto;
+        pointer-events: auto;
+      }
+
+      .sidebar[data-collapsed="true"] .sidebar-top {
+        justify-content: space-between;
+      }
+
+      .sidebar[data-collapsed="true"] .nav-item {
+        padding: 0 10px 0 8px;
+        justify-content: flex-start;
+        gap: 10px;
+      }
+
+      .sidebar[data-collapsed="true"] .nav-label {
+        opacity: 1;
+        width: auto;
+        flex: 1;
+        pointer-events: auto;
+      }
+
+      .sidebar[data-collapsed="true"] .nav-kbd {
+        opacity: 1;
+        width: auto;
+        padding: 2px 6px;
+        flex: initial;
+      }
+
+      .sidebar.is-mobile-open {
+        transform: translateX(0);
+      }
+
+      .main-area {
+        padding: 18px 16px calc(84px + env(safe-area-inset-bottom, 0px));
+      }
+
+      .view-title {
+        font-size: 21px;
+      }
+
+      .composer-textarea {
+        padding: 18px 18px 14px;
+      }
+
+      .composer-footer {
+        padding: 12px 16px;
+      }
+
+      .memo-card {
+        padding: 18px 20px;
+      }
+
+      .memo-actions {
+        opacity: 1;
+      }
+
+      .btn,
+      .filter-tab-btn,
+      .tool-btn,
+      .prefix-chip,
+      .search-input,
+      .memo-action-btn {
+        min-height: 44px;
+      }
+
+      .task-checkbox {
+        width: 28px;
+        height: 28px;
+      }
+
+      .search-field {
+        max-width: none;
+        width: 100%;
+        flex-basis: 100%;
+      }
+
+      .stats-bento-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .tool-group {
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .formatter-panes.is-split {
+        grid-template-columns: 1fr;
+      }
+
+      .formatter-pane-before {
+        border-right: none;
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .formatter-textarea {
+        min-height: 240px;
+      }
+    }
+
+    /* =========================================================================
+       Accessibility Media Preferences
+       ========================================================================= */
+    @media (prefers-reduced-transparency: reduce) {
+      .sidebar,
+      .mobile-header {
+        background-color: var(--bg-sidebar);
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+      }
+
+      .toast-pill {
+        background-color: var(--bg-surface);
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+      }
+
+      .sidebar-backdrop {
+        background-color: rgba(15, 23, 42, 0.45);
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile Top Chrome -->
+    <header class="mobile-header">
+      <div class="mobile-header-left">
+        <button type="button" class="sidebar-toggle" id="mobile-menu-btn" aria-label="サイドバーを開く" aria-expanded="false">
+          <svg class="icon" viewBox="0 0 20 20" aria-hidden="true">
+            <rect x="2.5" y="3.5" width="15" height="13" rx="2.5"></rect>
+            <line x1="7.5" y1="3.5" x2="7.5" y2="16.5"></line>
+          </svg>
+        </button>
+        <span class="mobile-header-title" id="mobile-header-title">メモ</span>
+      </div>
+      <div class="mobile-quick-switch" aria-label="クイックタブ切替">
+        <button type="button" class="mobile-switch-btn is-active" id="mobile-tab-memo" data-tab="memo">メモ</button>
+        <button type="button" class="mobile-switch-btn" id="mobile-tab-formatter" data-tab="formatter">整形</button>
+      </div>
+    </header>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
+
+    <!-- Collapsible Left Sidebar -->
+    <aside class="sidebar" id="sidebar" data-collapsed="false" aria-label="ナビゲーション">
+      <div class="sidebar-top">
+        <div class="sidebar-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <img class="brand-icon-img" src="data:image/png;base64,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" width="38" height="38" alt="">
+          </span>
+          <span class="sidebar-brand-name">Memofile</span>
+        </div>
+        <button type="button" class="sidebar-toggle" id="sidebar-toggle-btn" aria-label="サイドバーを開閉" aria-expanded="true" title="サイドバーを開閉 (Ctrl+B)">
+          <svg class="icon" viewBox="0 0 20 20" aria-hidden="true">
+            <rect x="2.5" y="3.5" width="15" height="13" rx="2.5"></rect>
+            <line x1="7.5" y1="3.5" x2="7.5" y2="16.5"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div>
+        <p class="sidebar-section-label">ワークスペース</p>
+        <nav class="sidebar-nav" id="sidebar-nav" role="tablist" aria-label="作業モード">
+          <div class="nav-thumb" id="nav-thumb" aria-hidden="true"></div>
+          <button type="button" class="nav-item is-active" id="nav-tab-memo" role="tab" aria-selected="true" aria-controls="panel-memo" data-tab="memo" title="メモ">
+            <span class="nav-icon-squircle" aria-hidden="true">
+              <svg class="icon icon-sm" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M13.8 3.6a1.7 1.7 0 0 1 2.4 2.4L8.1 14.1l-3.3.9.9-3.3 8.1-8.1Z"></path>
+                <path d="M4 16.8h12"></path>
+              </svg>
+            </span>
+            <span class="nav-label">メモ</span>
+            <span class="nav-kbd" data-kbd="1">Ctrl+1</span>
+          </button>
+
+          <button type="button" class="nav-item" id="nav-tab-formatter" role="tab" aria-selected="false" aria-controls="panel-formatter" data-tab="formatter" title="テキスト整形">
+            <span class="nav-icon-squircle" aria-hidden="true">
+              <svg class="icon icon-sm" viewBox="0 0 20 20" aria-hidden="true">
+                <line x1="3.5" y1="5.5" x2="16.5" y2="5.5"></line>
+                <line x1="3.5" y1="10" x2="12" y2="10"></line>
+                <line x1="3.5" y1="14.5" x2="14.5" y2="14.5"></line>
+                <circle cx="15.2" cy="10" r="1.5"></circle>
+              </svg>
+            </span>
+            <span class="nav-label">テキスト整形</span>
+            <span class="nav-kbd" data-kbd="2">Ctrl+2</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="shortcut-list">
+          <div class="shortcut-row">
+            <span>サイドバー開閉</span>
+            <span class="kbd-chip" data-kbd="b">Ctrl+B</span>
+          </div>
+          <div class="shortcut-row">
+            <span>タブ切替</span>
+            <span class="kbd-chip" data-kbd="tabs">Ctrl+1 / 2</span>
+          </div>
+          <div class="shortcut-row">
+            <span>メモを保存</span>
+            <span class="kbd-chip" data-kbd="enter">Ctrl+Enter</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="main-area">
+      <!-- Tab 1: Quick Capture & Auto-Sorting Memo -->
+      <section class="tab-panel tab-panel-memo is-active" id="panel-memo" role="tabpanel" aria-labelledby="nav-tab-memo">
+        <header class="view-header">
+          <div class="view-title-group">
+            <h1 class="view-title">メモ</h1>
+            <span class="view-count tabular" id="memo-count-label">0件</span>
+          </div>
+          <div class="view-actions">
+            <button type="button" class="btn btn-secondary" id="export-copy-btn">
+              <svg class="icon icon-sm" viewBox="0 0 20 20" aria-hidden="true">
+                <rect x="6.5" y="6.5" width="9.5" height="10.5" rx="2"></rect>
+                <path d="M13.5 6.5V4.8A1.8 1.8 0 0 0 11.7 3H5.8A1.8 1.8 0 0 0 4 4.8v8.4A1.8 1.8 0 0 0 5.8 15H6.5"></path>
+              </svg>
+              <span>Markdownコピー</span>
+            </button>
+            <button type="button" class="btn btn-secondary" id="export-download-btn">
+              <svg class="icon icon-sm" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M10 3.5v9"></path>
+                <path d="m6.8 9.5 3.2 3.2 3.2-3.2"></path>
+                <path d="M4 14.5v1a1.5 1.5 0 0 0 1.5 1.5h9A1.5 1.5 0 0 0 16 15.5v-1"></path>
+              </svg>
+              <span>.md保存</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Clean Spacious Quick-Capture Composer -->
+        <div class="composer-card">
+          <label for="memo-input" class="sr-only">新しいメモを入力</label>
+          <textarea
+            id="memo-input"
+            class="composer-textarea"
+            rows="4"
+            placeholder="思いついたことをすぐ入力…（文頭に「t 」でタスク、「i 」でアイデア、「? 」で調べたいこと）"
+          ></textarea>
+          <div class="composer-footer">
+            <div class="composer-meta">
+              <span class="category-badge badge-note" id="composer-category-pill">
+                <span class="category-badge-dot" aria-hidden="true"></span>
+                <span id="composer-category-text">雑記</span>
+              </span>
+              <span class="prefix-divider" aria-hidden="true"></span>
+              <div class="prefix-chips" id="prefix-chips" aria-label="プレフィックスを挿入"></div>
+            </div>
+            <button type="button" class="btn btn-primary btn-save-lg" id="memo-save-btn">
+              <span>保存</span>
+              <span class="btn-kbd-hint" data-kbd="enter-short">Ctrl+↵</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Colored Filter Tabs & Clean Search Input -->
+        <div class="memo-controls">
+          <div class="filter-scroll">
+            <div class="filter-tabs" id="memo-filter-tabs" role="tablist" aria-label="カテゴリ絞り込み">
+              <div class="filter-thumb" id="filter-thumb" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="search-field">
+            <svg class="icon icon-sm search-icon" viewBox="0 0 20 20" aria-hidden="true">
+              <circle cx="9" cy="9" r="5.5"></circle>
+              <line x1="13.2" y1="13.2" x2="16.8" y2="16.8"></line>
+            </svg>
+            <label for="memo-search" class="sr-only">メモを検索</label>
+            <input type="search" id="memo-search" class="search-input" placeholder="メモを検索" autocomplete="off">
+            <button type="button" class="search-clear" id="memo-search-clear" aria-label="検索をクリア">
+              <svg class="icon icon-sm" viewBox="0 0 20 20" aria-hidden="true">
+                <line x1="6" y1="6" x2="14" y2="14"></line>
+                <line x1="14" y1="6" x2="6" y2="14"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Memo List -->
+        <div class="memo-list" id="memo-list"></div>
+      </section>
+
+      <!-- Tab 2: Batch Text Formatter -->
+      <section class="tab-panel tab-panel-formatter" id="panel-formatter" role="tabpanel" aria-labelledby="nav-tab-formatter">
+        <header class="view-header">
+          <div class="view-title-group">
+            <h1 class="view-title">テキスト整形</h1>
+          </div>
+          <div class="view-actions">
+            <button type="button" class="btn btn-secondary" id="formatter-split-btn" aria-pressed="false">
+              <svg class="icon icon-sm" viewBox="0 0 20 20" aria-hidden="true">
+                <rect x="3" y="4" width="14" height="12" rx="2"></rect>
+                <line x1="10" y1="4" x2="10" y2="16"></line>
+              </svg>
+              <span id="formatter-split-label">2ペイン比較</span>
+            </button>
+            <button type="button" class="btn btn-secondary" id="formatter-undo-btn" disabled>
+              <svg class="icon icon-sm" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M6.5 7.5H3.5v-3"></path>
+                <path d="M4 7.5A6.5 6.5 0 1 1 5.6 14.5"></path>
+              </svg>
+              <span id="formatter-undo-label">1つ戻す</span>
+            </button>
+            <button type="button" class="btn btn-danger-ghost" id="formatter-clear-btn">
+              <svg class="icon icon-sm" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M4.5 6h11"></path>
+                <path d="M8 6V4.5A1 1 0 0 1 9 3.5h2a1 1 0 0 1 1 1V6"></path>
+                <path d="M6 6l.7 9.5A1.5 1.5 0 0 0 8.2 17h3.6a1.5 1.5 0 0 0 1.5-1.5L14 6"></path>
+              </svg>
+              <span>クリア</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- 4-Tile Bento Real-Time Statistics -->
+        <div class="stats-bento-grid" aria-label="リアルタイム統計">
+          <div class="stat-tile">
+            <span class="stat-tile-head">
+              <span class="stat-dot stat-dot-blue" aria-hidden="true"></span>
+              <span>文字数（空白込み）</span>
+            </span>
+            <span class="stat-tile-value" id="stat-chars">0</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-tile-head">
+              <span class="stat-dot stat-dot-teal" aria-hidden="true"></span>
+              <span>文字数（空白抜き）</span>
+            </span>
+            <span class="stat-tile-value" id="stat-chars-no-space">0</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-tile-head">
+              <span class="stat-dot stat-dot-amber" aria-hidden="true"></span>
+              <span>行数</span>
+            </span>
+            <span class="stat-tile-value" id="stat-lines">0</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-tile-head">
+              <span class="stat-dot stat-dot-violet" aria-hidden="true"></span>
+              <span>原稿用紙（400字換算）</span>
+            </span>
+            <span class="stat-tile-value" id="stat-sheets">0枚</span>
+          </div>
+        </div>
+
+        <!-- 1-Pane / 2-Pane Editor Card -->
+        <div class="formatter-card">
+          <div class="formatter-panes" id="formatter-panes">
+            <div class="formatter-pane formatter-pane-before">
+              <div class="pane-header">
+                <label for="formatter-before" class="pane-label">加工前（比較元）</label>
+                <button type="button" class="btn btn-ghost btn-sm" id="formatter-sync-baseline-btn">現在値を基準にする</button>
+              </div>
+              <textarea
+                id="formatter-before"
+                class="formatter-textarea formatter-textarea-readonly"
+                readonly
+                placeholder="ツールを実行すると、加工前のテキストがここに保持されます"
+              ></textarea>
+            </div>
+            <div class="formatter-pane">
+              <div class="pane-header">
+                <label for="formatter-input" class="pane-label">整形テキスト（入出力・連続加工）</label>
+                <span class="pane-badge">ボタンを連続実行して段階的に加工できます</span>
+              </div>
+              <textarea
+                id="formatter-input"
+                class="formatter-textarea"
+                placeholder="ここにテキストを貼り付けるか入力して、下のツールボタンで一括整形・変換できます"
+              ></textarea>
+            </div>
+          </div>
+          <div class="formatter-footer">
+            <span class="formatter-hint">作業内容は自動でブラウザに保存されます</span>
+            <div class="formatter-footer-actions">
+              <button type="button" class="btn btn-primary" id="formatter-copy-btn">
+                <svg class="icon icon-sm" viewBox="0 0 20 20" aria-hidden="true">
+                  <rect x="6.5" y="6.5" width="9.5" height="10.5" rx="2"></rect>
+                  <path d="M13.5 6.5V4.8A1.8 1.8 0 0 0 11.7 3H5.8A1.8 1.8 0 0 0 4 4.8v8.4A1.8 1.8 0 0 0 5.8 15H6.5"></path>
+                </svg>
+                <span>全文コピー</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grouped Tool Buttons (Declarative Config) -->
+        <div class="tool-shelf" id="tool-shelf" aria-label="テキスト整形・変換ツール"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Single Accessible Status Toast Region -->
+  <div class="toast-region" role="status" aria-live="polite" aria-atomic="true">
+    <div class="toast-pill" id="toast-pill">
+      <span class="toast-dot" aria-hidden="true">
+        <svg class="icon icon-xs" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="m4.8 10.4 3.4 3.4 7-7.4"></path>
+        </svg>
+      </span>
+      <span id="toast-message"></span>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      'use strict';
+
+      /* =======================================================================
+         1. Extensible Configuration (Categories, Tool Groups & Text Tools)
+         ======================================================================= */
+      const STORAGE_KEY = 'memofile_promax_v1';
+      const LEGACY_STORAGE_KEY = 'memofile_app_v1';
+      const MAX_HISTORY = 50;
+      const TOAST_DURATION_MS = 3200;
+
+      /**
+       * 自動仕分けカテゴリ設定
+       * カテゴリを追加する場合は末尾の 'note'（フォールバック）より前に追加する。
+       */
+      const MEMO_CATEGORIES = [
+        {
+          id: 'task',
+          label: 'タスク',
+          shortLabel: 'タスク',
+          prefixKey: 't',
+          prefixInsert: 't ',
+          prefixRegex: /^[tTｔＴ][ \u3000]+/,
+          badgeClass: 'badge-task',
+          filterDotClass: 'filter-dot-task',
+          hasCheckbox: true
+        },
+        {
+          id: 'idea',
+          label: 'アイデア',
+          shortLabel: 'アイデア',
+          prefixKey: 'i',
+          prefixInsert: 'i ',
+          prefixRegex: /^[iIｉＩ][ \u3000]+/,
+          badgeClass: 'badge-idea',
+          filterDotClass: 'filter-dot-idea',
+          hasCheckbox: false
+        },
+        {
+          id: 'question',
+          label: '調べたいこと',
+          shortLabel: '調べたい',
+          prefixKey: '?',
+          prefixInsert: '? ',
+          prefixRegex: /^[?？][ \u3000]+/,
+          badgeClass: 'badge-question',
+          filterDotClass: 'filter-dot-question',
+          hasCheckbox: false
+        },
+        {
+          id: 'note',
+          label: '雑記',
+          shortLabel: '雑記',
+          prefixKey: '',
+          prefixInsert: '',
+          prefixRegex: null,
+          badgeClass: 'badge-note',
+          filterDotClass: 'filter-dot-note',
+          hasCheckbox: false
+        }
+      ];
+
+      const CATEGORY_MAP = Object.fromEntries(MEMO_CATEGORIES.map((cat) => [cat.id, cat]));
+
+      /**
+       * テキスト整形ツールグループ設定
+       */
+      const TOOL_GROUPS = [
+        { id: 'clean', label: '掃除', className: 'tool-group-clean', iconKey: 'sparkle' },
+        { id: 'convert', label: '変換', className: 'tool-group-convert', iconKey: 'convert' }
+      ];
+
+      /**
+       * テキスト一括整形・変換ツール設定
+       * 新しい整形ボタンを追加する場合はこの配列にオブジェクトを追加するだけで自動描画される。
+       */
+      const TEXT_TOOLS = [
+        {
+          id: 'collapse-blank-lines',
+          group: 'clean',
+          label: '余計な空行を削除',
+          iconKey: 'linesCollapse',
+          description: '連続する改行や空行を1つの改行にまとめます',
+          transform(text) {
+            const next = text
+              .replace(/\r\n/g, '\n')
+              .replace(/\n(?:[ \t\u3000]*\n)+/g, '\n')
+              .replace(/^(?:[ \t\u3000]*\n)+|(?:\n[ \t\u3000]*)+$/g, '');
+            return { text: next, message: '余計な空行を削除しました' };
+          }
+        },
+        {
+          id: 'remove-all-newlines',
+          group: 'clean',
+          label: 'すべての改行を削除',
+          iconKey: 'singleLine',
+          description: '改行を取り除いて1行に連結します',
+          transform(text) {
+            const next = text
+              .replace(/\r\n/g, '\n')
+              .replace(/([!-~])\n+([!-~])/g, '$1 $2')
+              .replace(/\n+/g, '');
+            return { text: next, message: 'すべての改行を削除しました' };
+          }
+        },
+        {
+          id: 'trim-lines',
+          group: 'clean',
+          label: '行頭・行末の空白を削除',
+          iconKey: 'trim',
+          description: '各行の前後にある半角・全角スペースやタブを削除します',
+          transform(text) {
+            const next = text
+              .replace(/\r\n/g, '\n')
+              .split('\n')
+              .map((line) => line.replace(/^[\t \u3000]+|[\t \u3000]+$/g, ''))
+              .join('\n');
+            return { text: next, message: '行頭・行末の空白を削除しました' };
+          }
+        },
+        {
+          id: 'zenkaku-to-hankaku',
+          group: 'clean',
+          label: '全角英数・記号を半角に',
+          iconKey: 'widthHalf',
+          description: '全角英数字・記号・全角スペースを半角に統一します',
+          transform(text) {
+            const next = text
+              .replace(/[\uFF01-\uFF5E]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0xFEE0))
+              .replace(/\u3000/g, ' ');
+            return { text: next, message: '全角英数・記号を半角に統一しました' };
+          }
+        },
+        {
+          id: 'strip-markdown',
+          group: 'clean',
+          label: 'Markdown記号を除去',
+          iconKey: 'plainText',
+          description: '見出し・太字・コード・箇条書き等のMarkdown記号をプレーンテキスト化します',
+          transform(text) {
+            const next = text
+              .replace(/\r\n/g, '\n')
+              .replace(/^[ \t]*```[^\n]*$/gm, '')
+              .replace(/^[ \t]*#{1,6}[ \t]+/gm, '')
+              .replace(/^[ \t]*>[ \t]?/gm, '')
+              .replace(/^([ \t]*)[-*+][ \t]+\[[ xX]\][ \t]+/gm, '$1')
+              .replace(/^([ \t]*)[-*+][ \t]+/gm, '$1')
+              .replace(/^[ \t]*(?:[-*_][ \t]*){3,}$/gm, '')
+              .replace(/!\[([^\]]*)\]\([^)]+\)/g, '$1')
+              .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+              .replace(/(\*\*|__)(.*?)\1/g, '$2')
+              .replace(/(\*|_)(.*?)\1/g, '$2')
+              .replace(/~~(.*?)~~/g, '$1')
+              .replace(/`([^`]+)`/g, '$1');
+            return { text: next, message: 'Markdown記号を除去しました' };
+          }
+        },
+        {
+          id: 'tsv-to-markdown',
+          group: 'convert',
+          label: 'タブ区切り → 表に変換',
+          iconKey: 'table',
+          description: 'スプレッドシート等のタブ区切りテキストをMarkdownテーブルに変換します',
+          transform(text) {
+            if (!text.includes('\t')) {
+              return { text, unchangedReason: 'タブ区切りのテキストが見つかりません' };
+            }
+            const rawLines = text
+              .replace(/\r\n/g, '\n')
+              .replace(/\n+$/, '')
+              .split('\n');
+            const rows = rawLines.map((line) =>
+              line.split('\t').map((cell) => cell.trim().replace(/\|/g, '\\|'))
+            );
+            const colCount = rows.reduce((max, row) => Math.max(max, row.length), 0);
+            if (colCount === 0) {
+              return { text, unchangedReason: '変換できる表データがありません' };
+            }
+            const formatRow = (cells) => {
+              const padded = [];
+              for (let i = 0; i < colCount; i += 1) {
+                padded.push(cells[i] !== undefined ? cells[i] : '');
+              }
+              return '| ' + padded.join(' | ') + ' |';
+            };
+            const header = formatRow(rows[0]);
+            const separator = '| ' + Array(colCount).fill('---').join(' | ') + ' |';
+            const body = rows.slice(1).map(formatRow);
+            const next = [header, separator, ...body].join('\n');
+            return { text: next, message: 'Markdownテーブルに変換しました' };
+          }
+        },
+        {
+          id: 'unify-bullets',
+          group: 'convert',
+          label: '箇条書きを「- 」に統一',
+          iconKey: 'listBullet',
+          description: '・、●、* などの行頭箇条書き記号を「- 」に揃えます',
+          transform(text) {
+            const bulletRegex = /^([ \t\u3000]*)(?:[・●○◯▪▫■□◆◇▶▷※＊+＋][ \t\u3000]*|\*(?!\*)[ \t\u3000]*|[-ー−–—][ \t\u3000]+)/;
+            const next = text
+              .replace(/\r\n/g, '\n')
+              .split('\n')
+              .map((line) => line.replace(bulletRegex, '$1- '))
+              .join('\n');
+            return { text: next, message: '箇条書き記号を「- 」に統一しました' };
+          }
+        },
+        {
+          id: 'toggle-parens',
+          group: 'convert',
+          label: '括弧の統一 （）⇔ ()',
+          iconKey: 'parens',
+          description: '全角括弧「（）」と半角括弧「()」を切り替えて統一します',
+          transform(text) {
+            if (/[（）]/.test(text)) {
+              const next = text.replace(/（/g, '(').replace(/）/g, ')');
+              return { text: next, message: '半角括弧 () に統一しました' };
+            }
+            if (/[()]/.test(text)) {
+              const next = text.replace(/\(/g, '（').replace(/\)/g, '）');
+              return { text: next, message: '全角括弧 （） に統一しました' };
+            }
+            return { text, unchangedReason: '変換できる括弧がありません' };
+          }
+        }
+      ];
+
+      /* =======================================================================
+         2. Pure Domain Helpers
+         ======================================================================= */
+      function detectCategory(rawText) {
+        const value = String(rawText || '');
+        for (const cat of MEMO_CATEGORIES) {
+          if (cat.prefixRegex && cat.prefixRegex.test(value)) {
+            return cat;
+          }
+        }
+        return CATEGORY_MAP.note;
+      }
+
+      function parseMemoInput(rawText) {
+        const normalized = String(rawText || '').replace(/\r\n/g, '\n');
+        for (const cat of MEMO_CATEGORIES) {
+          if (cat.prefixRegex && cat.prefixRegex.test(normalized)) {
+            const stripped = normalized.replace(cat.prefixRegex, '').trim();
+            return { category: cat.id, content: stripped };
+          }
+        }
+        return { category: 'note', content: normalized.trim() };
+      }
+
+      function formatTimestamp(ms) {
+        const d = new Date(ms);
+        const pad = (n) => String(n).padStart(2, '0');
+        return `${d.getFullYear()}/${pad(d.getMonth() + 1)}/${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+      }
+
+      function formatFilenameTimestamp(ms) {
+        const d = new Date(ms);
+        const pad = (n) => String(n).padStart(2, '0');
+        return `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}-${pad(d.getHours())}${pad(d.getMinutes())}`;
+      }
+
+      function formatMemosAsMarkdown(memos) {
+        return memos
+          .map((memo) => {
+            const cat = CATEGORY_MAP[memo.category] || CATEGORY_MAP.note;
+            const lines = String(memo.content || '').replace(/\r\n/g, '\n').split('\n');
+            const firstLine = lines[0] || '';
+            const restLines = lines.slice(1).map((line) => `  ${line}`);
+            const prefix = cat.hasCheckbox
+              ? (memo.completed ? '- [x] ' : '- [ ] ')
+              : `- [${cat.label}] `;
+            return [prefix + firstLine, ...restLines].join('\n');
+          })
+          .join('\n');
+      }
+
+      function computeTextStats(text) {
+        const str = String(text || '');
+        const withoutNewlines = str.replace(/\r?\n/g, '');
+        const chars = [...withoutNewlines].length;
+        const charsNoSpace = [...str.replace(/[\s\u3000]/g, '')].length;
+        const lines = str.length === 0 ? 0 : str.replace(/\r\n/g, '\n').split('\n').length;
+        const sheetsLabel =
+          chars === 0
+            ? '0枚'
+            : `${Math.max(0.1, Math.round((chars / 400) * 10) / 10).toFixed(1)}枚`;
+        return { chars, charsNoSpace, lines, sheetsLabel };
+      }
+
+      /* =======================================================================
+         3. Persistence & State (Non-Destructive Fallback From Legacy Key)
+         ======================================================================= */
+      const DEFAULT_STATE = {
+        activeTab: 'memo',
+        sidebarCollapsed: false,
+        memoFilter: 'all',
+        memos: [],
+        formatterText: '',
+        formatterBaselineText: '',
+        formatterSplitView: false
+      };
+
+      function sanitizeMemos(list) {
+        if (!Array.isArray(list)) return [];
+        return list
+          .filter((m) => m && typeof m.content === 'string')
+          .map((m) => ({
+            id: typeof m.id === 'string' ? m.id : `m_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+            category: CATEGORY_MAP[m.category] ? m.category : 'note',
+            content: m.content,
+            completed: Boolean(m.completed),
+            createdAt: typeof m.createdAt === 'number' ? m.createdAt : Date.now(),
+            updatedAt: typeof m.updatedAt === 'number' ? m.updatedAt : Date.now()
+          }));
+      }
+
+      function loadState() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            return {
+              activeTab: parsed.activeTab === 'formatter' ? 'formatter' : 'memo',
+              sidebarCollapsed: Boolean(parsed.sidebarCollapsed),
+              memoFilter:
+                parsed.memoFilter === 'all' || CATEGORY_MAP[parsed.memoFilter]
+                  ? parsed.memoFilter
+                  : 'all',
+              memos: sanitizeMemos(parsed.memos),
+              formatterText: typeof parsed.formatterText === 'string' ? parsed.formatterText : '',
+              formatterBaselineText:
+                typeof parsed.formatterBaselineText === 'string'
+                  ? parsed.formatterBaselineText
+                  : (typeof parsed.formatterText === 'string' ? parsed.formatterText : ''),
+              formatterSplitView: Boolean(parsed.formatterSplitView)
+            };
+          }
+
+          // One-time read-only fallback from legacy index.html storage (never mutates LEGACY_STORAGE_KEY)
+          const legacyRaw = window.localStorage.getItem(LEGACY_STORAGE_KEY);
+          if (legacyRaw) {
+            const legacyParsed = JSON.parse(legacyRaw);
+            const inheritedText = typeof legacyParsed.formatterText === 'string' ? legacyParsed.formatterText : '';
+            return {
+              ...DEFAULT_STATE,
+              memos: sanitizeMemos(legacyParsed.memos),
+              formatterText: inheritedText,
+              formatterBaselineText: inheritedText
+            };
+          }
+
+          return { ...DEFAULT_STATE, memos: [] };
+        } catch {
+          return { ...DEFAULT_STATE, memos: [] };
+        }
+      }
+
+      function saveState() {
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch {
+          // Gracefully ignore storage quota or private-mode restrictions
+        }
+      }
+
+      const state = loadState();
+      let searchQuery = '';
+      let editingMemoId = null;
+      let formatterHistory = [];
+      let lastTypedSnapshot = state.formatterText;
+      let typingSnapshotTimer = null;
+      let toastTimer = null;
+      let isMobileSidebarOpen = false;
+
+      /* =======================================================================
+         4. DOM References
+         ======================================================================= */
+      const els = {
+        sidebar: document.getElementById('sidebar'),
+        sidebarToggleBtn: document.getElementById('sidebar-toggle-btn'),
+        mobileMenuBtn: document.getElementById('mobile-menu-btn'),
+        mobileHeaderTitle: document.getElementById('mobile-header-title'),
+        mobileTabMemo: document.getElementById('mobile-tab-memo'),
+        mobileTabFormatter: document.getElementById('mobile-tab-formatter'),
+        sidebarBackdrop: document.getElementById('sidebar-backdrop'),
+        sidebarNav: document.getElementById('sidebar-nav'),
+        navThumb: document.getElementById('nav-thumb'),
+        navTabMemo: document.getElementById('nav-tab-memo'),
+        navTabFormatter: document.getElementById('nav-tab-formatter'),
+        panelMemo: document.getElementById('panel-memo'),
+        panelFormatter: document.getElementById('panel-formatter'),
+
+        memoCountLabel: document.getElementById('memo-count-label'),
+        exportCopyBtn: document.getElementById('export-copy-btn'),
+        exportDownloadBtn: document.getElementById('export-download-btn'),
+        memoInput: document.getElementById('memo-input'),
+        memoSaveBtn: document.getElementById('memo-save-btn'),
+        composerCategoryPill: document.getElementById('composer-category-pill'),
+        composerCategoryText: document.getElementById('composer-category-text'),
+        prefixChips: document.getElementById('prefix-chips'),
+        memoFilterTabs: document.getElementById('memo-filter-tabs'),
+        filterThumb: document.getElementById('filter-thumb'),
+        memoSearch: document.getElementById('memo-search'),
+        memoSearchClear: document.getElementById('memo-search-clear'),
+        memoList: document.getElementById('memo-list'),
+
+        toolShelf: document.getElementById('tool-shelf'),
+        formatterSplitBtn: document.getElementById('formatter-split-btn'),
+        formatterSplitLabel: document.getElementById('formatter-split-label'),
+        formatterPanes: document.getElementById('formatter-panes'),
+        formatterBefore: document.getElementById('formatter-before'),
+        formatterSyncBaselineBtn: document.getElementById('formatter-sync-baseline-btn'),
+        formatterInput: document.getElementById('formatter-input'),
+        formatterUndoBtn: document.getElementById('formatter-undo-btn'),
+        formatterUndoLabel: document.getElementById('formatter-undo-label'),
+        formatterClearBtn: document.getElementById('formatter-clear-btn'),
+        formatterCopyBtn: document.getElementById('formatter-copy-btn'),
+        statChars: document.getElementById('stat-chars'),
+        statCharsNoSpace: document.getElementById('stat-chars-no-space'),
+        statLines: document.getElementById('stat-lines'),
+        statSheets: document.getElementById('stat-sheets'),
+
+        toastPill: document.getElementById('toast-pill'),
+        toastMessage: document.getElementById('toast-message')
+      };
+
+      /* =======================================================================
+         5. Cohesive Inline SVG Icon Set (Zero Emojis)
+         ======================================================================= */
+      const ICON_DEFS = {
+        check: [{ tag: 'path', attrs: { d: 'm4.5 10.3 3.7 3.7 7.3-7.6' } }],
+        send: [
+          { tag: 'line', attrs: { x1: '3.5', y1: '6', x2: '12.5', y2: '6' } },
+          { tag: 'line', attrs: { x1: '3.5', y1: '10', x2: '10', y2: '10' } },
+          { tag: 'line', attrs: { x1: '3.5', y1: '14', x2: '10', y2: '14' } },
+          { tag: 'path', attrs: { d: 'm13 10.5 3.2 3.2L13 16.9' } },
+          { tag: 'line', attrs: { x1: '10.8', y1: '13.7', x2: '16', y2: '13.7' } }
+        ],
+        copy: [
+          { tag: 'rect', attrs: { x: '6.5', y: '6.5', width: '9.5', height: '10.5', rx: '2' } },
+          { tag: 'path', attrs: { d: 'M13.5 6.5V4.8A1.8 1.8 0 0 0 11.7 3H5.8A1.8 1.8 0 0 0 4 4.8v8.4A1.8 1.8 0 0 0 5.8 15H6.5' } }
+        ],
+        edit: [
+          { tag: 'path', attrs: { d: 'M13.6 3.7a1.6 1.6 0 0 1 2.3 2.3L8.2 13.7l-3.1.8.8-3.1 7.7-7.7Z' } },
+          { tag: 'path', attrs: { d: 'M4 16.6h12' } }
+        ],
+        trash: [
+          { tag: 'path', attrs: { d: 'M4.5 6h11' } },
+          { tag: 'path', attrs: { d: 'M8 6V4.5A1 1 0 0 1 9 3.5h2a1 1 0 0 1 1 1V6' } },
+          { tag: 'path', attrs: { d: 'M6 6l.7 9.5A1.5 1.5 0 0 0 8.2 17h3.6a1.5 1.5 0 0 0 1.5-1.5L14 6' } }
+        ],
+        sparkle: [
+          { tag: 'path', attrs: { d: 'm10 3.2 1.4 4.1 4.1 1.4-4.1 1.4L10 14.2l-1.4-4.1-4.1-1.4 4.1-1.4L10 3.2Z' } },
+          { tag: 'path', attrs: { d: 'm15.2 13.5.6 1.7 1.7.6-1.7.6-.6 1.7-.6-1.7-1.7-.6 1.7-.6.6-1.7Z' } }
+        ],
+        convert: [
+          { tag: 'path', attrs: { d: 'M4.5 7.2h11l-2.8-2.8' } },
+          { tag: 'path', attrs: { d: 'M15.5 12.8h-11l2.8 2.8' } }
+        ],
+        linesCollapse: [
+          { tag: 'line', attrs: { x1: '4', y1: '5.5', x2: '16', y2: '5.5' } },
+          { tag: 'line', attrs: { x1: '4', y1: '10', x2: '16', y2: '10' } },
+          { tag: 'line', attrs: { x1: '4', y1: '14.5', x2: '12', y2: '14.5' } }
+        ],
+        singleLine: [
+          { tag: 'line', attrs: { x1: '3.5', y1: '10', x2: '16.5', y2: '10' } },
+          { tag: 'path', attrs: { d: 'm6.5 7-3 3 3 3' } },
+          { tag: 'path', attrs: { d: 'm13.5 7 3 3-3 3' } }
+        ],
+        trim: [
+          { tag: 'line', attrs: { x1: '4', y1: '4.5', x2: '4', y2: '15.5' } },
+          { tag: 'line', attrs: { x1: '16', y1: '4.5', x2: '16', y2: '15.5' } },
+          { tag: 'line', attrs: { x1: '7.5', y1: '10', x2: '12.5', y2: '10' } }
+        ],
+        widthHalf: [
+          { tag: 'path', attrs: { d: 'M4.5 14 7.3 6h.4l2.8 8' } },
+          { tag: 'line', attrs: { x1: '5.5', y1: '11.5', x2: '9.5', y2: '11.5' } },
+          { tag: 'path', attrs: { d: 'M12.5 10h3.5' } },
+          { tag: 'path', attrs: { d: 'm14.2 8.2 1.8 1.8-1.8 1.8' } }
+        ],
+        plainText: [
+          { tag: 'path', attrs: { d: 'M4.5 5.5h11' } },
+          { tag: 'path', attrs: { d: 'M10 5.5v9.5' } },
+          { tag: 'line', attrs: { x1: '4', y1: '16', x2: '16', y2: '4' } }
+        ],
+        table: [
+          { tag: 'rect', attrs: { x: '3.5', y: '4.5', width: '13', height: '11', rx: '1.8' } },
+          { tag: 'line', attrs: { x1: '3.5', y1: '8.5', x2: '16.5', y2: '8.5' } },
+          { tag: 'line', attrs: { x1: '8.2', y1: '4.5', x2: '8.2', y2: '15.5' } }
+        ],
+        listBullet: [
+          { tag: 'circle', attrs: { cx: '4.8', cy: '6', r: '1', fill: 'currentColor' } },
+          { tag: 'circle', attrs: { cx: '4.8', cy: '10', r: '1', fill: 'currentColor' } },
+          { tag: 'circle', attrs: { cx: '4.8', cy: '14', r: '1', fill: 'currentColor' } },
+          { tag: 'line', attrs: { x1: '8', y1: '6', x2: '16', y2: '6' } },
+          { tag: 'line', attrs: { x1: '8', y1: '10', x2: '16', y2: '10' } },
+          { tag: 'line', attrs: { x1: '8', y1: '14', x2: '16', y2: '14' } }
+        ],
+        parens: [
+          { tag: 'path', attrs: { d: 'M7.5 4.5C5.2 7 5.2 13 7.5 15.5' } },
+          { tag: 'path', attrs: { d: 'M12.5 4.5c2.3 2.5 2.3 8.5 0 11' } }
+        ]
+      };
+
+      function createSvgIcon(iconKey, className = 'icon icon-sm') {
+        const defs = ICON_DEFS[iconKey] || [];
+        const svgNS = 'http://www.w3.org/2000/svg';
+        const svg = document.createElementNS(svgNS, 'svg');
+        svg.setAttribute('viewBox', '0 0 20 20');
+        svg.setAttribute('aria-hidden', 'true');
+        if (className) svg.setAttribute('class', className);
+        for (const item of defs) {
+          const node = document.createElementNS(svgNS, item.tag);
+          for (const [k, v] of Object.entries(item.attrs)) {
+            node.setAttribute(k, v);
+          }
+          svg.appendChild(node);
+        }
+        return svg;
+      }
+
+      async function copyTextToClipboard(text) {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          try {
+            await navigator.clipboard.writeText(text);
+            return true;
+          } catch {
+            // Fallback for file:// or restricted clipboard environments
+          }
+        }
+        try {
+          const helper = document.createElement('textarea');
+          helper.value = text;
+          helper.setAttribute('readonly', '');
+          helper.style.position = 'fixed';
+          helper.style.top = '-9999px';
+          helper.style.left = '-9999px';
+          document.body.appendChild(helper);
+          helper.select();
+          const ok = document.execCommand('copy');
+          document.body.removeChild(helper);
+          return ok;
+        } catch {
+          return false;
+        }
+      }
+
+      function showToast(message) {
+        els.toastMessage.textContent = message;
+        els.toastPill.classList.add('is-visible');
+        if (toastTimer) {
+          clearTimeout(toastTimer);
+        }
+        toastTimer = setTimeout(() => {
+          els.toastPill.classList.remove('is-visible');
+          toastTimer = null;
+        }, TOAST_DURATION_MS);
+      }
+
+      /* =======================================================================
+         6. Platform Shortcut Labels, Sidebar & Tab Navigation
+         ======================================================================= */
+      function initPlatformShortcutHints() {
+        const isMac = /Mac|iPhone|iPad|iPod/i.test(navigator.platform || navigator.userAgent || '');
+        const mod = isMac ? '⌘' : 'Ctrl+';
+        document.querySelectorAll('[data-kbd]').forEach((node) => {
+          const type = node.getAttribute('data-kbd');
+          if (type === '1') node.textContent = `${mod}1`;
+          if (type === '2') node.textContent = `${mod}2`;
+          if (type === 'b') node.textContent = `${mod}B`;
+          if (type === 'tabs') node.textContent = `${mod}1 / 2`;
+          if (type === 'enter') node.textContent = `${mod}Enter`;
+          if (type === 'enter-short') node.textContent = isMac ? '⌘↵' : 'Ctrl+↵';
+        });
+        els.sidebarToggleBtn.title = `サイドバーを開閉 (${mod}B)`;
+      }
+
+      function isMobileViewport() {
+        return window.matchMedia('(max-width: 767px)').matches;
+      }
+
+      function updateNavThumb() {
+        const activeNav = els.sidebarNav.querySelector('.nav-item.is-active');
+        if (!activeNav || activeNav.offsetHeight === 0) return;
+        els.navThumb.style.height = `${activeNav.offsetHeight}px`;
+        els.navThumb.style.transform = `translateY(${activeNav.offsetTop}px)`;
+        els.navThumb.classList.add('is-ready');
+      }
+
+      function applySidebarState() {
+        const collapsed = state.sidebarCollapsed;
+        els.sidebar.setAttribute('data-collapsed', collapsed ? 'true' : 'false');
+        els.sidebarToggleBtn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+        els.sidebar.classList.toggle('is-mobile-open', isMobileSidebarOpen);
+        els.sidebarBackdrop.classList.toggle('is-visible', isMobileSidebarOpen);
+        els.mobileMenuBtn.setAttribute('aria-expanded', isMobileSidebarOpen ? 'true' : 'false');
+        requestAnimationFrame(updateNavThumb);
+      }
+
+      function toggleSidebar() {
+        if (isMobileViewport()) {
+          isMobileSidebarOpen = !isMobileSidebarOpen;
+          applySidebarState();
+          return;
+        }
+        state.sidebarCollapsed = !state.sidebarCollapsed;
+        saveState();
+        applySidebarState();
+        requestAnimationFrame(updateFilterThumb);
+      }
+
+      function closeMobileSidebar() {
+        if (!isMobileSidebarOpen) return;
+        isMobileSidebarOpen = false;
+        applySidebarState();
+      }
+
+      function switchTab(tabId, { focusInput = true } = {}) {
+        const nextTab = tabId === 'formatter' ? 'formatter' : 'memo';
+        state.activeTab = nextTab;
+        saveState();
+
+        const isMemo = nextTab === 'memo';
+        els.navTabMemo.classList.toggle('is-active', isMemo);
+        els.navTabMemo.setAttribute('aria-selected', isMemo ? 'true' : 'false');
+        els.navTabFormatter.classList.toggle('is-active', !isMemo);
+        els.navTabFormatter.setAttribute('aria-selected', !isMemo ? 'true' : 'false');
+        updateNavThumb();
+
+        els.mobileTabMemo.classList.toggle('is-active', isMemo);
+        els.mobileTabFormatter.classList.toggle('is-active', !isMemo);
+
+        els.panelMemo.classList.toggle('is-active', isMemo);
+        els.panelFormatter.classList.toggle('is-active', !isMemo);
+        els.mobileHeaderTitle.textContent = isMemo ? 'メモ' : 'テキスト整形';
+
+        closeMobileSidebar();
+
+        if (isMemo) {
+          requestAnimationFrame(() => {
+            updateFilterThumb();
+            if (focusInput) els.memoInput.focus();
+          });
+        } else if (focusInput) {
+          requestAnimationFrame(() => {
+            els.formatterInput.focus();
+          });
+        }
+      }
+
+      /* =======================================================================
+         7. Tab 1: Memo Composer, Colored Filter Tabs, Search, Cards & Export
+         ======================================================================= */
+      function buildPrefixChips() {
+        els.prefixChips.textContent = '';
+        for (const cat of MEMO_CATEGORIES) {
+          if (!cat.prefixInsert) continue;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'prefix-chip';
+          btn.dataset.category = cat.id;
+          btn.setAttribute('aria-pressed', 'false');
+          btn.title = `文頭に「${cat.prefixInsert}」を挿入（${cat.label}）`;
+
+          const keySpan = document.createElement('span');
+          keySpan.className = 'prefix-chip-key';
+          keySpan.textContent = cat.prefixKey;
+
+          const labelSpan = document.createElement('span');
+          labelSpan.textContent = cat.shortLabel;
+
+          btn.appendChild(keySpan);
+          btn.appendChild(labelSpan);
+          btn.addEventListener('click', () => applyPrefixToComposer(cat));
+          els.prefixChips.appendChild(btn);
+        }
+      }
+
+      function applyPrefixToComposer(targetCat) {
+        const raw = els.memoInput.value;
+        const currentCat = detectCategory(raw);
+        let stripped = raw;
+        if (currentCat.prefixRegex) {
+          stripped = raw.replace(currentCat.prefixRegex, '');
+        }
+        if (currentCat.id === targetCat.id) {
+          els.memoInput.value = stripped;
+        } else {
+          els.memoInput.value = targetCat.prefixInsert + stripped;
+        }
+        autoSizeComposer();
+        updateComposerLiveCategory();
+        els.memoInput.focus();
+        const end = els.memoInput.value.length;
+        els.memoInput.setSelectionRange(end, end);
+      }
+
+      function autoSizeComposer() {
+        els.memoInput.style.height = 'auto';
+        const nextHeight = Math.min(Math.max(els.memoInput.scrollHeight, 136), 360);
+        els.memoInput.style.height = `${nextHeight}px`;
+      }
+
+      function updateComposerLiveCategory() {
+        const detected = detectCategory(els.memoInput.value);
+        els.composerCategoryPill.className = `category-badge ${detected.badgeClass}`;
+        els.composerCategoryText.textContent = detected.label;
+
+        els.prefixChips.querySelectorAll('.prefix-chip').forEach((chip) => {
+          const isActive = chip.dataset.category === detected.id;
+          chip.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        });
+      }
+
+      function getCategoryCounts() {
+        const counts = { all: state.memos.length };
+        for (const cat of MEMO_CATEGORIES) {
+          counts[cat.id] = 0;
+        }
+        for (const memo of state.memos) {
+          if (counts[memo.category] !== undefined) {
+            counts[memo.category] += 1;
+          }
+        }
+        return counts;
+      }
+
+      function buildFilterTabs() {
+        const filters = [
+          { id: 'all', label: 'すべて', dotClass: 'filter-dot-all' },
+          ...MEMO_CATEGORIES.map((cat) => ({
+            id: cat.id,
+            label: cat.label,
+            dotClass: cat.filterDotClass
+          }))
+        ];
+
+        els.memoFilterTabs.querySelectorAll('.filter-tab-btn').forEach((node) => node.remove());
+
+        for (const item of filters) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'filter-tab-btn';
+          btn.setAttribute('role', 'tab');
+          btn.dataset.filter = item.id;
+
+          const dot = document.createElement('span');
+          dot.className = `filter-dot ${item.dotClass}`;
+          dot.setAttribute('aria-hidden', 'true');
+
+          const label = document.createElement('span');
+          label.textContent = item.label;
+
+          const count = document.createElement('span');
+          count.className = 'filter-count';
+          count.dataset.countFor = item.id;
+          count.textContent = '0';
+
+          btn.appendChild(dot);
+          btn.appendChild(label);
+          btn.appendChild(count);
+
+          btn.addEventListener('click', () => {
+            state.memoFilter = item.id;
+            saveState();
+            updateFilterActiveState();
+            renderMemoList();
+          });
+
+          els.memoFilterTabs.appendChild(btn);
+        }
+
+        renderFilterTabs();
+      }
+
+      function updateFilterThumb() {
+        const activeBtn = els.memoFilterTabs.querySelector('.filter-tab-btn.is-active');
+        if (!activeBtn || activeBtn.offsetWidth === 0) return;
+        els.filterThumb.dataset.filter = activeBtn.dataset.filter || 'all';
+        els.filterThumb.style.width = `${activeBtn.offsetWidth}px`;
+        els.filterThumb.style.transform = `translateX(${activeBtn.offsetLeft}px)`;
+        els.filterThumb.classList.add('is-ready');
+      }
+
+      function updateFilterActiveState() {
+        els.memoFilterTabs.querySelectorAll('.filter-tab-btn').forEach((btn) => {
+          const isActive = btn.dataset.filter === state.memoFilter;
+          btn.classList.toggle('is-active', isActive);
+          btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        });
+        updateFilterThumb();
+      }
+
+      function renderFilterTabs() {
+        const counts = getCategoryCounts();
+        els.memoFilterTabs.querySelectorAll('.filter-count').forEach((node) => {
+          const id = node.dataset.countFor;
+          node.textContent = String(counts[id] || 0);
+        });
+        updateFilterActiveState();
+      }
+
+      function getFilteredMemos() {
+        const query = searchQuery.trim().toLowerCase();
+        return state.memos.filter((memo) => {
+          if (state.memoFilter !== 'all' && memo.category !== state.memoFilter) {
+            return false;
+          }
+          if (query && !memo.content.toLowerCase().includes(query)) {
+            return false;
+          }
+          return true;
+        });
+      }
+
+      function addMemoFromComposer() {
+        const { category, content } = parseMemoInput(els.memoInput.value);
+        if (!content) {
+          showToast('メモの内容を入力してください');
+          els.memoInput.focus();
+          return;
+        }
+        const now = Date.now();
+        state.memos.unshift({
+          id: `m_${now}_${Math.random().toString(36).slice(2, 7)}`,
+          category,
+          content,
+          completed: false,
+          createdAt: now,
+          updatedAt: now
+        });
+        saveState();
+
+        els.memoInput.value = '';
+        autoSizeComposer();
+        updateComposerLiveCategory();
+        renderFilterTabs();
+        renderMemoList();
+        els.memoInput.focus();
+
+        const catLabel = (CATEGORY_MAP[category] || CATEGORY_MAP.note).label;
+        showToast(`「${catLabel}」に保存しました`);
+      }
+
+      function toggleTaskCompleted(memoId) {
+        const memo = state.memos.find((m) => m.id === memoId);
+        if (!memo) return;
+        memo.completed = !memo.completed;
+        memo.updatedAt = Date.now();
+        saveState();
+        renderMemoList();
+      }
+
+      function deleteMemo(memoId) {
+        const idx = state.memos.findIndex((m) => m.id === memoId);
+        if (idx === -1) return;
+        state.memos.splice(idx, 1);
+        if (editingMemoId === memoId) editingMemoId = null;
+        saveState();
+        renderFilterTabs();
+        renderMemoList();
+        showToast('メモを削除しました');
+      }
+
+      async function copyMemo(memoId) {
+        const memo = state.memos.find((m) => m.id === memoId);
+        if (!memo) return;
+        const ok = await copyTextToClipboard(memo.content);
+        showToast(ok ? 'メモをコピーしました' : 'コピーに失敗しました');
+      }
+
+      function sendMemoToFormatter(memoId) {
+        const memo = state.memos.find((m) => m.id === memoId);
+        if (!memo) return;
+        if (state.formatterText && state.formatterText !== memo.content) {
+          pushFormatterHistory(state.formatterText);
+        }
+        state.formatterText = memo.content;
+        state.formatterBaselineText = memo.content;
+        lastTypedSnapshot = memo.content;
+        els.formatterInput.value = memo.content;
+        els.formatterBefore.value = memo.content;
+        updateFormatterStats();
+        updateUndoButton();
+        saveState();
+        switchTab('formatter', { focusInput: true });
+        showToast('整形ボックスへ送りました');
+      }
+
+      function saveEditedMemo(memoId, rawContent, selectedCategory) {
+        const memo = state.memos.find((m) => m.id === memoId);
+        if (!memo) return;
+        const detected = detectCategory(rawContent);
+        let nextCategory = selectedCategory;
+        let nextContent = rawContent.replace(/\r\n/g, '\n').trim();
+        if (detected.prefixRegex) {
+          nextCategory = detected.id;
+          nextContent = rawContent.replace(/\r\n/g, '\n').replace(detected.prefixRegex, '').trim();
+        }
+        if (!nextContent) {
+          showToast('メモの内容が空です');
+          return;
+        }
+        memo.category = CATEGORY_MAP[nextCategory] ? nextCategory : 'note';
+        memo.content = nextContent;
+        if (!CATEGORY_MAP[memo.category].hasCheckbox) {
+          memo.completed = false;
+        }
+        memo.updatedAt = Date.now();
+        editingMemoId = null;
+        saveState();
+        renderFilterTabs();
+        renderMemoList();
+        showToast('メモを更新しました');
+      }
+
+      function renderMemoCard(memo) {
+        const cat = CATEGORY_MAP[memo.category] || CATEGORY_MAP.note;
+        const card = document.createElement('article');
+        card.className = 'memo-card';
+        if (cat.hasCheckbox && memo.completed) {
+          card.classList.add('is-completed');
+        }
+        card.dataset.id = memo.id;
+
+        const header = document.createElement('div');
+        header.className = 'memo-card-header';
+
+        const meta = document.createElement('div');
+        meta.className = 'memo-card-meta';
+
+        const badge = document.createElement('span');
+        badge.className = `category-badge ${cat.badgeClass}`;
+        const badgeDot = document.createElement('span');
+        badgeDot.className = 'category-badge-dot';
+        badgeDot.setAttribute('aria-hidden', 'true');
+        const badgeText = document.createElement('span');
+        badgeText.textContent = cat.label;
+        badge.appendChild(badgeDot);
+        badge.appendChild(badgeText);
+
+        const time = document.createElement('time');
+        time.className = 'memo-time';
+        time.dateTime = new Date(memo.createdAt).toISOString();
+        time.textContent = formatTimestamp(memo.createdAt);
+
+        meta.appendChild(badge);
+        meta.appendChild(time);
+        header.appendChild(meta);
+
+        // Understated actions (clean at rest, soft semantic tint on hover/focus)
+        const actions = document.createElement('div');
+        actions.className = 'memo-actions';
+
+        const makeActionBtn = ({ className, iconKey, label, onClick }) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `memo-action-btn ${className || ''}`.trim();
+          btn.title = label;
+          btn.setAttribute('aria-label', label);
+          btn.appendChild(createSvgIcon(iconKey, 'icon icon-sm'));
+          const span = document.createElement('span');
+          span.textContent = label;
+          btn.appendChild(span);
+          btn.addEventListener('click', onClick);
+          return btn;
+        };
+
+        actions.appendChild(
+          makeActionBtn({
+            className: 'memo-action-send',
+            iconKey: 'send',
+            label: '整形へ送る',
+            onClick: () => sendMemoToFormatter(memo.id)
+          })
+        );
+        actions.appendChild(
+          makeActionBtn({
+            iconKey: 'copy',
+            label: 'コピー',
+            onClick: () => copyMemo(memo.id)
+          })
+        );
+        actions.appendChild(
+          makeActionBtn({
+            iconKey: 'edit',
+            label: '編集',
+            onClick: () => {
+              editingMemoId = memo.id;
+              renderMemoList();
+            }
+          })
+        );
+        actions.appendChild(
+          makeActionBtn({
+            className: 'memo-action-delete',
+            iconKey: 'trash',
+            label: '削除',
+            onClick: () => deleteMemo(memo.id)
+          })
+        );
+
+        header.appendChild(actions);
+        card.appendChild(header);
+
+        if (editingMemoId === memo.id) {
+          const editBox = document.createElement('div');
+          editBox.className = 'memo-edit-box';
+
+          const textarea = document.createElement('textarea');
+          textarea.className = 'memo-edit-textarea';
+          textarea.value = memo.content;
+          textarea.setAttribute('aria-label', 'メモを編集');
+
+          let selectedCategory = memo.category;
+
+          const footer = document.createElement('div');
+          footer.className = 'memo-edit-footer';
+
+          const catsWrap = document.createElement('div');
+          catsWrap.className = 'memo-edit-cats';
+          for (const optionCat of MEMO_CATEGORIES) {
+            const cBtn = document.createElement('button');
+            cBtn.type = 'button';
+            cBtn.className = `memo-edit-cat-btn${optionCat.id === selectedCategory ? ' is-selected' : ''}`;
+            cBtn.setAttribute('aria-pressed', optionCat.id === selectedCategory ? 'true' : 'false');
+            cBtn.textContent = optionCat.label;
+            cBtn.addEventListener('click', () => {
+              selectedCategory = optionCat.id;
+              catsWrap.querySelectorAll('.memo-edit-cat-btn').forEach((b) => {
+                const isSel = b === cBtn;
+                b.classList.toggle('is-selected', isSel);
+                b.setAttribute('aria-pressed', isSel ? 'true' : 'false');
+              });
+            });
+            catsWrap.appendChild(cBtn);
+          }
+
+          const editActions = document.createElement('div');
+          editActions.className = 'memo-edit-actions';
+
+          const cancelBtn = document.createElement('button');
+          cancelBtn.type = 'button';
+          cancelBtn.className = 'btn btn-ghost btn-sm';
+          cancelBtn.textContent = 'キャンセル';
+          cancelBtn.addEventListener('click', () => {
+            editingMemoId = null;
+            renderMemoList();
+          });
+
+          const saveBtn = document.createElement('button');
+          saveBtn.type = 'button';
+          saveBtn.className = 'btn btn-primary btn-sm';
+          saveBtn.textContent = '保存';
+          saveBtn.addEventListener('click', () => {
+            saveEditedMemo(memo.id, textarea.value, selectedCategory);
+          });
+
+          textarea.addEventListener('keydown', (e) => {
+            if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+              e.preventDefault();
+              saveEditedMemo(memo.id, textarea.value, selectedCategory);
+            } else if (e.key === 'Escape') {
+              e.preventDefault();
+              editingMemoId = null;
+              renderMemoList();
+            }
+          });
+
+          editActions.appendChild(cancelBtn);
+          editActions.appendChild(saveBtn);
+          footer.appendChild(catsWrap);
+          footer.appendChild(editActions);
+          editBox.appendChild(textarea);
+          editBox.appendChild(footer);
+          card.appendChild(editBox);
+
+          requestAnimationFrame(() => {
+            textarea.focus();
+            textarea.setSelectionRange(textarea.value.length, textarea.value.length);
+          });
+        } else {
+          const bodyRow = document.createElement('div');
+          bodyRow.className = 'memo-body-row';
+
+          if (cat.hasCheckbox) {
+            const checkBtn = document.createElement('button');
+            checkBtn.type = 'button';
+            checkBtn.className = `task-checkbox${memo.completed ? ' is-checked' : ''}`;
+            checkBtn.setAttribute('role', 'checkbox');
+            checkBtn.setAttribute('aria-checked', memo.completed ? 'true' : 'false');
+            checkBtn.setAttribute('aria-label', memo.completed ? 'タスクを未完了に戻す' : 'タスクを完了にする');
+            checkBtn.appendChild(createSvgIcon('check', ''));
+            checkBtn.addEventListener('click', () => toggleTaskCompleted(memo.id));
+            bodyRow.appendChild(checkBtn);
+          }
+
+          const p = document.createElement('p');
+          p.className = 'memo-text';
+          p.textContent = memo.content;
+          bodyRow.appendChild(p);
+          card.appendChild(bodyRow);
+        }
+
+        return card;
+      }
+
+      function renderMemoList() {
+        const visible = getFilteredMemos();
+        const total = state.memos.length;
+        els.memoCountLabel.textContent =
+          visible.length === total ? `${total}件` : `${visible.length} / ${total}件`;
+
+        els.memoList.textContent = '';
+
+        if (total === 0) {
+          const empty = document.createElement('div');
+          empty.className = 'empty-state';
+
+          const title = document.createElement('p');
+          title.className = 'empty-state-title';
+          title.textContent = 'まだメモはありません';
+
+          const desc = document.createElement('p');
+          desc.className = 'empty-state-desc';
+          desc.textContent = '上の入力欄に思いついたことを書いて保存すると、文頭の記号に合わせて自動で分類されます。';
+
+          const rules = document.createElement('div');
+          rules.className = 'empty-state-rules';
+          for (const cat of MEMO_CATEGORIES) {
+            if (!cat.prefixInsert) continue;
+            const chip = document.createElement('button');
+            chip.type = 'button';
+            chip.className = 'prefix-chip';
+            const k = document.createElement('span');
+            k.className = 'prefix-chip-key';
+            k.textContent = `${cat.prefixKey} `;
+            const l = document.createElement('span');
+            l.textContent = `${cat.label}を書く`;
+            chip.appendChild(k);
+            chip.appendChild(l);
+            chip.addEventListener('click', () => applyPrefixToComposer(cat));
+            rules.appendChild(chip);
+          }
+
+          empty.appendChild(title);
+          empty.appendChild(desc);
+          empty.appendChild(rules);
+          els.memoList.appendChild(empty);
+          return;
+        }
+
+        if (visible.length === 0) {
+          const empty = document.createElement('div');
+          empty.className = 'empty-state';
+
+          const title = document.createElement('p');
+          title.className = 'empty-state-title';
+          title.textContent = '条件に一致するメモはありません';
+
+          const resetBtn = document.createElement('button');
+          resetBtn.type = 'button';
+          resetBtn.className = 'btn btn-secondary btn-sm';
+          resetBtn.textContent = '絞り込みをリセット';
+          resetBtn.addEventListener('click', () => {
+            state.memoFilter = 'all';
+            searchQuery = '';
+            els.memoSearch.value = '';
+            els.memoSearchClear.classList.remove('is-visible');
+            saveState();
+            renderFilterTabs();
+            renderMemoList();
+          });
+
+          empty.appendChild(title);
+          empty.appendChild(resetBtn);
+          els.memoList.appendChild(empty);
+          return;
+        }
+
+        const frag = document.createDocumentFragment();
+        for (const memo of visible) {
+          frag.appendChild(renderMemoCard(memo));
+        }
+        els.memoList.appendChild(frag);
+      }
+
+      async function exportCopyMarkdown() {
+        const visible = getFilteredMemos();
+        if (visible.length === 0) {
+          showToast('書き出すメモがありません');
+          return;
+        }
+        const md = formatMemosAsMarkdown(visible);
+        const ok = await copyTextToClipboard(md);
+        showToast(ok ? '表示中のメモをMarkdownでコピーしました' : 'コピーに失敗しました');
+      }
+
+      function exportDownloadMarkdown() {
+        const visible = getFilteredMemos();
+        if (visible.length === 0) {
+          showToast('書き出すメモがありません');
+          return;
+        }
+        const md = formatMemosAsMarkdown(visible) + '\n';
+        const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = `memos-${formatFilenameTimestamp(Date.now())}.md`;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        showToast('Markdownファイルを保存しました');
+      }
+
+      /* =======================================================================
+         8. Tab 2: Batch Text Formatter, 2-Pane Split View, History & Stats
+         ======================================================================= */
+      function buildToolShelf() {
+        els.toolShelf.textContent = '';
+        for (const group of TOOL_GROUPS) {
+          const row = document.createElement('div');
+          row.className = `tool-group ${group.className}`;
+
+          const badge = document.createElement('span');
+          badge.className = 'tool-group-badge';
+          badge.appendChild(createSvgIcon(group.iconKey, 'icon icon-xs'));
+          const badgeLabel = document.createElement('span');
+          badgeLabel.textContent = group.label;
+          badge.appendChild(badgeLabel);
+
+          const buttonsWrap = document.createElement('div');
+          buttonsWrap.className = 'tool-buttons';
+
+          const tools = TEXT_TOOLS.filter((tool) => tool.group === group.id);
+          for (const tool of tools) {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'tool-btn';
+            btn.dataset.toolId = tool.id;
+            btn.title = tool.description;
+            btn.appendChild(createSvgIcon(tool.iconKey, 'icon icon-xs'));
+            const labelSpan = document.createElement('span');
+            labelSpan.textContent = tool.label;
+            btn.appendChild(labelSpan);
+            btn.addEventListener('click', () => applyTextTool(tool.id));
+            buttonsWrap.appendChild(btn);
+          }
+
+          row.appendChild(badge);
+          row.appendChild(buttonsWrap);
+          els.toolShelf.appendChild(row);
+        }
+      }
+
+      function applySplitViewState() {
+        const isSplit = Boolean(state.formatterSplitView);
+        els.formatterPanes.classList.toggle('is-split', isSplit);
+        els.formatterSplitBtn.classList.toggle('is-active', isSplit);
+        els.formatterSplitBtn.setAttribute('aria-pressed', isSplit ? 'true' : 'false');
+        els.formatterSplitLabel.textContent = isSplit ? '1ペインに戻す' : '2ペイン比較';
+      }
+
+      function toggleSplitView() {
+        state.formatterSplitView = !state.formatterSplitView;
+        if (state.formatterSplitView && !state.formatterBaselineText && state.formatterText) {
+          state.formatterBaselineText = state.formatterText;
+          els.formatterBefore.value = state.formatterBaselineText;
+        }
+        saveState();
+        applySplitViewState();
+      }
+
+      function syncFormatterBaseline() {
+        state.formatterBaselineText = els.formatterInput.value;
+        els.formatterBefore.value = state.formatterBaselineText;
+        saveState();
+        showToast('現在のテキストを比較元に更新しました');
+      }
+
+      function pushFormatterHistory(snapshot) {
+        if (formatterHistory.length > 0 && formatterHistory[formatterHistory.length - 1] === snapshot) {
+          return;
+        }
+        formatterHistory.push(snapshot);
+        if (formatterHistory.length > MAX_HISTORY) {
+          formatterHistory.shift();
+        }
+      }
+
+      function updateUndoButton() {
+        const count = formatterHistory.length;
+        els.formatterUndoBtn.disabled = count === 0;
+        els.formatterUndoLabel.textContent = count > 0 ? `1つ戻す (${count})` : '1つ戻す';
+      }
+
+      function updateFormatterStats() {
+        const stats = computeTextStats(state.formatterText);
+        els.statChars.textContent = stats.chars.toLocaleString('ja-JP');
+        els.statCharsNoSpace.textContent = stats.charsNoSpace.toLocaleString('ja-JP');
+        els.statLines.textContent = stats.lines.toLocaleString('ja-JP');
+        els.statSheets.textContent = stats.sheetsLabel;
+      }
+
+      function flushPendingTypingSnapshot() {
+        if (typingSnapshotTimer) {
+          clearTimeout(typingSnapshotTimer);
+          typingSnapshotTimer = null;
+        }
+        if (lastTypedSnapshot !== state.formatterText) {
+          pushFormatterHistory(lastTypedSnapshot);
+          lastTypedSnapshot = state.formatterText;
+          updateUndoButton();
+        }
+      }
+
+      function applyTextTool(toolId) {
+        const tool = TEXT_TOOLS.find((t) => t.id === toolId);
+        if (!tool) return;
+
+        const current = els.formatterInput.value;
+        if (!current) {
+          showToast('整形するテキストを入力してください');
+          els.formatterInput.focus();
+          return;
+        }
+
+        if (typingSnapshotTimer) {
+          clearTimeout(typingSnapshotTimer);
+          typingSnapshotTimer = null;
+        }
+
+        const result = tool.transform(current);
+        if (result.unchangedReason) {
+          showToast(result.unchangedReason);
+          return;
+        }
+        if (result.text === current) {
+          showToast('変更箇所はありませんでした');
+          return;
+        }
+
+        if (!state.formatterBaselineText) {
+          state.formatterBaselineText = current;
+          els.formatterBefore.value = current;
+        }
+
+        pushFormatterHistory(current);
+        state.formatterText = result.text;
+        lastTypedSnapshot = result.text;
+        els.formatterInput.value = result.text;
+        saveState();
+        updateFormatterStats();
+        updateUndoButton();
+        showToast(result.message || '整形を適用しました');
+      }
+
+      function undoFormatter() {
+        if (typingSnapshotTimer) {
+          clearTimeout(typingSnapshotTimer);
+          typingSnapshotTimer = null;
+        }
+        if (formatterHistory.length === 0) return;
+        const previous = formatterHistory.pop();
+        state.formatterText = previous;
+        lastTypedSnapshot = previous;
+        els.formatterInput.value = previous;
+        saveState();
+        updateFormatterStats();
+        updateUndoButton();
+        els.formatterInput.focus();
+        showToast('1つ前の状態に戻しました');
+      }
+
+      function clearFormatter() {
+        const current = els.formatterInput.value;
+        if (!current) {
+          showToast('すでに空です');
+          return;
+        }
+        if (typingSnapshotTimer) {
+          clearTimeout(typingSnapshotTimer);
+          typingSnapshotTimer = null;
+        }
+        pushFormatterHistory(current);
+        state.formatterText = '';
+        state.formatterBaselineText = '';
+        lastTypedSnapshot = '';
+        els.formatterInput.value = '';
+        els.formatterBefore.value = '';
+        saveState();
+        updateFormatterStats();
+        updateUndoButton();
+        els.formatterInput.focus();
+        showToast('テキストをクリアしました');
+      }
+
+      async function copyFormatterText() {
+        const current = els.formatterInput.value;
+        if (!current) {
+          showToast('コピーするテキストがありません');
+          return;
+        }
+        const ok = await copyTextToClipboard(current);
+        showToast(ok ? '全文をコピーしました' : 'コピーに失敗しました');
+      }
+
+      /* =======================================================================
+         9. Event Wiring & Initialization
+         ======================================================================= */
+      function bindEvents() {
+        els.sidebarToggleBtn.addEventListener('click', toggleSidebar);
+        els.mobileMenuBtn.addEventListener('click', toggleSidebar);
+        els.sidebarBackdrop.addEventListener('click', closeMobileSidebar);
+
+        els.navTabMemo.addEventListener('click', () => switchTab('memo'));
+        els.navTabFormatter.addEventListener('click', () => switchTab('formatter'));
+        els.mobileTabMemo.addEventListener('click', () => switchTab('memo'));
+        els.mobileTabFormatter.addEventListener('click', () => switchTab('formatter'));
+
+        // Tab 1 Composer
+        els.memoInput.addEventListener('input', () => {
+          autoSizeComposer();
+          updateComposerLiveCategory();
+        });
+        els.memoInput.addEventListener('keydown', (e) => {
+          if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+            e.preventDefault();
+            addMemoFromComposer();
+          }
+        });
+        els.memoSaveBtn.addEventListener('click', addMemoFromComposer);
+
+        // Tab 1 Search & Export
+        els.memoSearch.addEventListener('input', () => {
+          searchQuery = els.memoSearch.value;
+          els.memoSearchClear.classList.toggle('is-visible', searchQuery.length > 0);
+          renderMemoList();
+        });
+        els.memoSearchClear.addEventListener('click', () => {
+          searchQuery = '';
+          els.memoSearch.value = '';
+          els.memoSearchClear.classList.remove('is-visible');
+          renderMemoList();
+          els.memoSearch.focus();
+        });
+        els.exportCopyBtn.addEventListener('click', exportCopyMarkdown);
+        els.exportDownloadBtn.addEventListener('click', exportDownloadMarkdown);
+
+        // Tab 2 Formatter
+        els.formatterSplitBtn.addEventListener('click', toggleSplitView);
+        els.formatterSyncBaselineBtn.addEventListener('click', syncFormatterBaseline);
+        els.formatterInput.addEventListener('input', () => {
+          const nextVal = els.formatterInput.value;
+          if (!state.formatterBaselineText && nextVal) {
+            state.formatterBaselineText = nextVal;
+            els.formatterBefore.value = nextVal;
+          }
+          state.formatterText = nextVal;
+          saveState();
+          updateFormatterStats();
+          if (typingSnapshotTimer) clearTimeout(typingSnapshotTimer);
+          typingSnapshotTimer = setTimeout(() => {
+            flushPendingTypingSnapshot();
+          }, 800);
+        });
+        els.formatterUndoBtn.addEventListener('click', undoFormatter);
+        els.formatterClearBtn.addEventListener('click', clearFormatter);
+        els.formatterCopyBtn.addEventListener('click', copyFormatterText);
+
+        // Global Shortcuts
+        window.addEventListener('keydown', (e) => {
+          if ((e.ctrlKey || e.metaKey) && !e.altKey) {
+            const key = e.key.toLowerCase();
+            if (key === 'b') {
+              e.preventDefault();
+              toggleSidebar();
+              return;
+            }
+            if (key === '1') {
+              e.preventDefault();
+              switchTab('memo', { focusInput: true });
+              return;
+            }
+            if (key === '2') {
+              e.preventDefault();
+              switchTab('formatter', { focusInput: true });
+              return;
+            }
+          }
+          if (e.key === 'Escape') {
+            if (isMobileSidebarOpen) {
+              closeMobileSidebar();
+            } else if (editingMemoId !== null) {
+              editingMemoId = null;
+              renderMemoList();
+            }
+          }
+        });
+
+        if (typeof ResizeObserver === 'function') {
+          const ro = new ResizeObserver(() => {
+            updateFilterThumb();
+            updateNavThumb();
+          });
+          ro.observe(els.memoFilterTabs);
+          ro.observe(els.sidebarNav);
+        }
+
+        window.addEventListener('resize', () => {
+          if (!isMobileViewport() && isMobileSidebarOpen) {
+            isMobileSidebarOpen = false;
+            applySidebarState();
+          }
+          updateFilterThumb();
+          updateNavThumb();
+        });
+      }
+
+      function init() {
+        initPlatformShortcutHints();
+        buildPrefixChips();
+        buildFilterTabs();
+        buildToolShelf();
+
+        els.formatterInput.value = state.formatterText;
+        els.formatterBefore.value = state.formatterBaselineText;
+        applySplitViewState();
+        updateFormatterStats();
+        updateUndoButton();
+        updateComposerLiveCategory();
+        renderMemoList();
+        applySidebarState();
+        bindEvents();
+
+        switchTab(state.activeTab, { focusInput: true });
+      }
+
+      init();
+    })();
+  </script>
+</body>
+</html>
